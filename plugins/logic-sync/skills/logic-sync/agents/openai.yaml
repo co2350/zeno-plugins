@@ -1,0 +1,6 @@
+interface:
+  display_name: Logic Sync
+  short_description: "查业务知识是否仍符合当前实现 / Consult project knowledge and assess readiness"
+  default_prompt: Use $logic-sync for this project within its existing rules and authorization.
+policy:
+  allow_implicit_invocation: true

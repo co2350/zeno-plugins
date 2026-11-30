@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scorecard"
+  short_description: "给方案按证据评分，分清已知和未知 / Evidence-based scoring"
+  default_prompt: "Use $scorecard to evaluate the requested object, keeping unsupported dimensions unknown."
+policy:
+  allow_implicit_invocation: true

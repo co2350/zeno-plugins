@@ -1,0 +1,6 @@
+interface:
+  display_name: "Review Pass"
+  short_description: "复核方案或计划能否执行、还缺哪些决定 / Review readiness"
+  default_prompt: "Use $review-pass to review the current artifact and distinguish revision needs from evidence and readiness."
+policy:
+  allow_implicit_invocation: true

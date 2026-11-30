@@ -1,0 +1,47 @@
+{
+  "package": "logic-sync",
+  "version": "0.3.0-rc.63",
+  "license": "Apache-2.0",
+  "acceptedBaseline": "rc.59 scoped local lifecycle acceptance",
+  "runtimeByteExact": {
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "f99a12c02faf1618aecbab743a66025eef785cdb9402eca6c06a235b9c72e378",
+    ".codex-plugin/plugin.json": "e04880870242cafe1b2a45fd0f4c366a5ca85df90b169fbf9de3349451349182",
+    "assets/icon.svg": "280396ca75c0a641652c2c0211aa0693fc271b53e47d0f3586dfb9b46324209d",
+    "hooks/hooks.json": "998b7c65bee7eba63c5e9b258f32f5bfa1bf83891794979726a734b329a379f0",
+    "references/knowledge-lifecycle.md": "10ef0ca0244fb5051b5e93caa633e6287066d9f4338b4fb46d4fdde649d12697",
+    "scripts/evidence_intake.cjs": "ff0c0aaf778fd6086cbaf900754d75e8a19bde628e9cbd97748e96cdd28e091f",
+    "scripts/logic_sync.cjs": "f5711506fcd40d7026c39240e58418351ff4dd2e886dceba9ac3a17b608fa97f",
+    "skills/knowledge-maintain/SKILL.md": "62aa55d656b0f699bce707597239442d8c60acb31c40d6d10cf96b1ba025e29f",
+    "skills/knowledge-setup/SKILL.md": "4424064c8a5f579ec8133b82fae850699353eff55484a253717edd5d344a830c",
+    "skills/logic-sync/SKILL.md": "d3e1e0461f70cbce55ec1f8461cef0ec583f1fc2e9e6f83d275a68b112176bef",
+    "skills/logic-sync/agents/openai.yaml": "e1fbadd255ef53be4f85a22ca7e8dd4bb352fd8d5d443d7661dd766f31e4b10c",
+    "skills/logic-sync/references/runtime.md": "a27aba2ba9d43ed26f0a7da2f5c14791c22d064c7efe54ea9e09c350716a0a03",
+    "skills/logic-sync/references/workflow.md": "bd1a880c95b68b33006f639f4342aa977182e1b534ab169def468a48b74c7b30",
+    "skills/knowledge-setup/agents/openai.yaml": "6f229a8920d3f206f341efe4233a6f31a0b76da1a26b8f45b194860778e0f732",
+    "skills/knowledge-setup/references/workflow.md": "2bbf44b685fac9c90d32e64a511e07df346c15007bfb8a1104e1523bbb6a92d6",
+    "skills/knowledge-maintain/agents/openai.yaml": "810c28785dab4228ede26ae98cc7eaeada7fbae8442f22c3c41101229eeb9ff8",
+    "skills/knowledge-maintain/references/workflow.md": "ebae6273131021a05bad40b229fb4b9938398c5593849806f3acaa9ab7622fa7"
+  },
+  "documentationOnlyChanges": [
+    "README.md",
+    "UPGRADING.md"
+  ],
+  "limits": [
+    "No private project facts or credentials",
+    "Amended resource acceptance, not original-budget compliance",
+    "Target-client loading and behavior require separate checks"
+  ],
+  "runtimeByteExactMeaning": "SHA-256 fingerprints of this public package. The prior baseline describes earlier scoped validation. The public manifest omits direct author contact.",
+  "maintenanceCandidate": {
+    "status": "LIMITED",
+    "helperSha256": "f5711506fcd40d7026c39240e58418351ff4dd2e886dceba9ac3a17b608fa97f",
+    "previousHelperSha256": "f5711506fcd40d7026c39240e58418351ff4dd2e886dceba9ac3a17b608fa97f",
+    "knownGaps": [
+      "Natural necessary Stop supplement, single reentry and subsequent authorized-maintenance chain not demonstrated.",
+      "Generation and token usage evidence unavailable for seven additional rejected identities."
+    ],
+    "releaseStatus": "rc.63 LIMITED: bilingual descriptions keep original names and default prompts. Prior runtime limits remain.",
+    "proposedVersion": "0.3.0-rc.63"
+  }
+}

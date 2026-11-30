@@ -1,0 +1,8 @@
+# Preserve the tested distributable byte-for-byte across Git clients.
+/README.md -text whitespace=cr-at-eol
+/NOTICE -text
+/UPGRADING.md -text whitespace=cr-at-eol
+/.agents/plugins/marketplace.json -text
+plugins/logic-sync/** -text whitespace=cr-at-eol
+plugins/handoff-bridge/** -text
+plugins/review-toolkit/** -text whitespace=cr-at-eol

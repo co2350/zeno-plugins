@@ -1,0 +1,10 @@
+Handoff Bridge
+Copyright 2026 Zeno
+Licensed under Apache-2.0.
+
+Bundled Skill provenance (unchanged runtime instructions/resources):
+- handoff-author: 0.1.0-rc.2
+- handoff-review: 0.1.0-rc.5
+- contract-adapt: 0.1.0-rc.2
+
+See SOURCE.json for exact resource fingerprints. This bundle changes distribution, not project authority.

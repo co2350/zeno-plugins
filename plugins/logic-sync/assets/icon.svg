@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Logic Sync knowledge index">
+  <rect width="80" height="80" rx="18" fill="#183D4D"/>
+  <path d="M24 19h28a5 5 0 0 1 5 5v34a5 5 0 0 1-5 5H24a5 5 0 0 1-5-5V24a5 5 0 0 1 5-5Z" fill="#F2FAFC"/>
+  <path d="M29 30h18M29 40h12M29 50h8" stroke="#245566" stroke-width="4" stroke-linecap="round"/>
+  <path d="M49 39v13h12" fill="none" stroke="#18BC9C" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="49" cy="36" r="5" fill="#18BC9C"/><circle cx="63" cy="52" r="5" fill="#18BC9C"/>
+</svg>

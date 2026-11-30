@@ -1,0 +1,6 @@
+interface:
+  display_name: "Handoff Author"
+  short_description: "把变更写成对方可执行的交接说明 / Write actionable handoffs"
+  default_prompt: "Use $handoff-author to prepare this handoff for the recipient, distinguishing goals, facts, confirmed decisions and pending delivery."
+policy:
+  allow_implicit_invocation: true

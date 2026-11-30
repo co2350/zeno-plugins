@@ -1,0 +1,6 @@
+interface:
+  display_name: "Code Quality Pass"
+  short_description: "复核本次代码改动的正确性和维护成本 / Lifecycle code quality"
+  default_prompt: "Use $code-quality-pass to review the scoped implementation for maintainability and justified complexity within current permission."
+policy:
+  allow_implicit_invocation: true

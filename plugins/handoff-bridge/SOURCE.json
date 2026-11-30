@@ -1,0 +1,35 @@
+{
+  "scope": "Original display names, default prompts and bilingual descriptions retained. Author and Review guidance updated; per-skill versions identify upstream origins; hashes describe current files.",
+  "skills": {
+    "handoff-author": {
+      "version": "0.1.0-rc.2",
+      "files": {
+        "agents/openai.yaml": "8b5a6700358be5cb3fc13178a68cfbecb1503999d964678180472ff0eb987fb0",
+        "references/web-handoffs.md": "ab83e29bd2d730b17e87fa6d104a8b1875795772f0ae63ce5311baed6d50d655",
+        "SKILL.md": "aa16f3825f17c686d8c1ebbd075a9fec89f3643426560e58c667b3d727a7ebb1"
+      }
+    },
+    "handoff-review": {
+      "version": "0.1.0-rc.5",
+      "files": {
+        "agents/openai.yaml": "4970f2078ccbfed94b163dfd8cfffedcea0766cbfebb22a3af554494104fd794",
+        "references/initial-handoff.md": "2a59dc0b29f31390a289ac62bda32741b48fe60906eca9a36e6c32a734958395",
+        "references/regression-cases.md": "254a5603f69fca2f984ea4a56a8f788f3689d03f2d17ced17cab4ae0071f8152",
+        "references/reply-template.md": "63d8ef4a11de151e019215e1a42672497b12f9c661e479ae37df6a1fca602387",
+        "references/source-lenses.md": "c5de96e11e6a5142e3dd76699aa783391ce5ccb73ba69aac6473924bec20d425",
+        "scripts/validate.ps1": "e2a677c5a8d030a6095ce52b3bc15a8f2060759f36ac0d70fca99650a5c616af",
+        "SKILL.md": "9cb94e62ff823f04a8684c32d07aa14dca8b6bffeb8887917b1f1e657a410eae"
+      }
+    },
+    "contract-adapt": {
+      "version": "0.1.0-rc.2",
+      "files": {
+        "agents/openai.yaml": "38e84b6153eaaed47adc373b8ab3cfc5989129299fe0d04744db3c9401bd84e8",
+        "references/backend-adaptation.md": "c871fd8fcd6b9aab05da02ebf495e075ac97498812760ad9d8bbce2b73c8f4d6",
+        "references/frontend-adaptation.md": "0b486019fa01a49d91d08c3a396688973ba9272edde72d4f4e5e8af5628c064a",
+        "SKILL.md": "7e8ce217b5cfd0ad4fad5c9d135564ee6265d1c356971fdbe39d339f0a076d0b"
+      }
+    }
+  },
+  "version": "0.1.0-rc.4"
+}

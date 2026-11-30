@@ -1,0 +1,27 @@
+# 更新 / Upgrading
+
+## 首次公开分发 / First public distribution
+
+| 插件 / Plugin | 版本 / Version |
+|---|---|
+| Handoff Bridge | 0.1.0-rc.4 |
+| Logic Sync | 0.3.0-rc.63 |
+| Review Toolkit | 0.1.0-rc.9 |
+
+安装入口见 [README](README.md)。Logic Sync 仍是功能受限的候选版本，验证范围见其[升级说明](plugins/logic-sync/UPGRADING.md)。
+
+See the [README](README.md) for installation. Logic Sync remains a limited candidate. See its [upgrade notes](plugins/logic-sync/UPGRADING.md) for verification limits.
+
+## 刷新来源 / Refresh the marketplace
+
+```powershell
+codex plugin marketplace upgrade zeno-plugins
+```
+
+刷新后，在 Codex Desktop 的 Plugins 中检查并更新所需插件。在新会话中确认已安装版本。若已注册同名来源，先确认该来源指向预期仓库。
+
+After refreshing, check and update the plugins you use in Codex Desktop. Confirm installed versions in a new chat. If a marketplace with the same name is already registered, check which repository it points to.
+
+Logic Sync 的 Hook 定义或随包脚本有变动时，请在 Settings → Hooks 中重新审阅并信任对应 Hook。若要停止使用某个插件，可在 Plugins 中停用或卸载它。
+
+If a Logic Sync hook definition or bundled script changes, review and trust the affected hook again in Settings → Hooks. To stop using a plugin, disable or uninstall it in Plugins.

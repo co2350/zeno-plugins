@@ -1,0 +1,7 @@
+interface:
+  display_name: Knowledge Setup
+  short_description: "检查项目知识入口是否接通 / Diagnose and connect project knowledge"
+  default_prompt: Use $knowledge-setup for this project within its existing rules
+    and authorization.
+policy:
+  allow_implicit_invocation: true

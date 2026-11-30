@@ -1,0 +1,7 @@
+interface:
+  display_name: Knowledge Maintain
+  short_description: "依据当前实现更新知识记录 / Build and maintain project knowledge"
+  default_prompt: Use $knowledge-maintain for this project within its existing rules
+    and authorization.
+policy:
+  allow_implicit_invocation: true

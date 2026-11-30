@@ -1,0 +1,6 @@
+interface:
+  display_name: "Contract Adapt"
+  short_description: "把收到的交接转成我方的实施方案 / Plan receiving-side implementation"
+  default_prompt: "Use $contract-adapt to analyze how our receiving team can implement this handoff, reuse existing capabilities and verify the result."
+policy:
+  allow_implicit_invocation: true

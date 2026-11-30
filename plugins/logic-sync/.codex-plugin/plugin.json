@@ -1,0 +1,28 @@
+{
+  "name": "logic-sync",
+  "version": "0.3.0-rc.63",
+  "description": "Project knowledge lookup, evidenced maintenance and guided setup with bounded lifecycle assessment. 项目知识：查阅、更新与接入。查现状用 $logic-sync，更新条目用 $knowledge-maintain，查接入用 $knowledge-setup。",
+  "author": {
+    "name": "Zeno"
+  },
+  "license": "Apache-2.0",
+  "hooks": "./hooks/hooks.json",
+  "interface": {
+    "displayName": "Logic Sync",
+    "shortDescription": "Consult, maintain, connect / 查阅、维护与接入知识",
+    "longDescription": "Three on-demand Skills cover normal task knowledge/readiness assessment, first build and maintenance, and setup guidance. Project rules and write authority stay primary. Actual host events/trust are required for automatic behavior; supported environments are reported from tests, not promised for every installation. 中文用法：查现状用 $logic-sync，更新条目用 $knowledge-maintain，查接入用 $knowledge-setup。",
+    "developerName": "Zeno",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Review the affected project knowledge and index against these verified changes; report the needed updates without editing files.",
+      "Update only authorized knowledge and index files from confirmed facts; read back the result and avoid duplicates.",
+      "请核对这些变更影响的业务知识与索引；保留项目规则、确认义务和版本边界，先只读列出维护建议。"
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

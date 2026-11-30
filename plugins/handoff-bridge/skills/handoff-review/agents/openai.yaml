@@ -1,0 +1,8 @@
+interface:
+  display_name: "Handoff Review"
+  short_description: "只读复核交接能否接手，区分确认与交付 / Review handoff readiness"
+  default_prompt: "Use $handoff-review to check or prepare this software-team handoff from my party's perspective, distinguish agreement from delivery, and identify the recipient's next action."
+
+policy:
+  allow_implicit_invocation: true
+
