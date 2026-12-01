@@ -45,6 +45,6 @@
 
 从团队源 `zeno-plugins` 选择 Handoff Bridge。旧用户需停用原 handoff-author、handoff-review、contract-adapt，再核对新会话每项只有一个有效来源；保留旧版本恢复记录，不直接修改缓存。官方目录审核不属于团队 Git 分发。
 首发兼容窗口及具体截止日期见维护仓库根 UPGRADING.md；旧目录／catalog 暂时保留但不再双线更新，窗口结束不会自动卸载任何人的插件。
-包版本为 0.1.0-rc.5。Handoff Review 在读取范围与已确认目标有差异时，核对接口契约，并沿同一身份的授权路径验证记录发现、业务标识和权威字段，再判断改动归属。来源和当前资源指纹见 [SOURCE.json](SOURCE.json)。
+包版本为 0.1.0-rc.6。Handoff Review 核对现有机制的具体缺口、部署运维与验证成本，并按实际授予对象、业务动作和服务端数据范围判断权限是否适合复用。来源和当前资源指纹见 [SOURCE.json](SOURCE.json)。
 
 许可证：[Apache-2.0](LICENSE)。署名与来源：[NOTICE](NOTICE)。

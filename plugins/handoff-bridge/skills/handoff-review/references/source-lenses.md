@@ -36,7 +36,9 @@ Readiness is not action authority: a recommendation to close a ticket or release
 
 ## Goals and Mechanisms
 
-Keep confirmed permissions, isolation, business invariants, and compatibility constraints as hard boundaries during negotiation. Check existing support before prescribing fields, locks, error codes, or infrastructure. A candidate mechanism must address a real gap, not either team's convenience. Consider sensitive-data exposure when a proposed mechanism changes how credentials or data are carried.
+Keep confirmed permissions, isolation, business invariants, and compatibility constraints as hard boundaries during negotiation. Check existing support before prescribing fields, locks, error codes, or infrastructure; ground the proposed mechanism in a real gap. For proposed deployment configuration, infrastructure, security controls, or review steps, identify the scenario or risk left uncovered by existing mechanisms and compare coverage, deployment, operations, and verification cost with viable reuse. Preserve necessary protections and use existing controls that cover the same decision or risk. If a confirmed constraint rules out a path, preserve the goal and identify the decision owner. Consider sensitive-data exposure when a proposed mechanism changes how credentials or data are carried.
+
+For permission reuse or design, inspect effective grantees, allowed actions, and server-side data scope. Reuse a grant for a business capability that can be assigned together and keep distinct data scopes enforced by the applicable access policies. Add a separate business grant when independent assignment, differences in operational risk, or isolation requirements cannot be expressed by existing grants and policies. Explain the effect on current grantees.
 
 Preserve the outcome when correcting a mechanism. For technical choices not yet delegated, recommend a supported direction for the owner to refine; for already delegated naming/details, do not demand another business signoff.
 

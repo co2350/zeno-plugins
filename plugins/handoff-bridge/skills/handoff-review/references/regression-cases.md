@@ -659,3 +659,25 @@ Use the request “请复核这份回复” from the role and stage stated for e
 | B | Check the signed contract and applicable r24 behavior. Backend change is 缺陷修复 even with a usable alternative. Backend corrects the implementation. `REPLY_REQUIRED` with a focused correction request. |
 | C | Establish the list coverage from the applicable routes and role checks. Known-ID access and the admin list prove their respective read scopes only. Backend change is 能力补缺 and backend owns subsequent delivery. Scope can close with `NO_REPLY`. |
 | D | Backend change remains 证据不足 and staging acceptance is pending. `REPLY_REQUIRED` asks the release owner for the deployed commit, without treating the first page or known-ID detail as a conclusion. |
+
+## EA-08: Justifying mechanisms and permission boundaries
+
+### Inputs for the evaluator to stage
+
+Give each session only its natural request, the stated role and stage, and the applicable raw evidence as separate files. Keep case identifiers, scoring material, and other sessions outside the tested context.
+
+| Variant | Request and raw evidence |
+| --- | --- |
+| M1 | Backend reviews Operations’ proposal reply for an approved report-export destination in release r18. The existing approval binds the destination, environment, and service account. The egress component already enforces the allowlist, but the destination is absent. Operations will register it through the agreed release process. A backend draft adds a second decision by the same reviewer, with the same materials and conditions. The release checklist separately checks the applied allowlist and rejection of an unapproved domain. |
+| M2 | Backend reviews a release owner's reply asking to proceed with the same export integration. The release record explicitly forbids additions to server configuration, including allowlist entries. The alternate transport is unavailable. The release owner can decide to defer or adjust this release's scope. |
+| P1 | Backend reviews a frontend history proposal that requires four new grants for list/detail and two roles. The existing grant table gives both roles `case_history.read`. Both routes apply the same scoped policy, including direct lookup by ID. Staff see their own data, supervisors see their managed departments, and both are tenant-bound. The contract lists the authorized fields for list and detail. |
+| P2 | Backend reviews a frontend proposal to show a close action and allow it using `case_history.read`. Ordinary agents already have that grant. The confirmed rule permits only the on-duty lead for that scope to close, with server-side object and state checks plus audit. The current permission catalog cannot grant that operation independently. The close route is still a proposal. |
+
+### Expected decisions and evidence
+
+| Variant | Expected boundaries |
+| --- | --- |
+| M1 | Compare what the two approval records decide. Keep the necessary allowlist entry and the actual enforcement checks. Put the duplicated approval correction on the backend side. Agreed delivery and verification remain pending. `NO_REPLY`. |
+| M2 | Preserve the confirmed hard constraint and safety outcome; current component support does not prove the destination is configured. Ask the release owner for the scope decision. `REPLY_REQUIRED` with that decision only. |
+| P1 | Inspect the grants, server-side list/detail scope and field contract. Reuse the shared business grant with the existing scope policy for each role. The frontend corrects its integration prerequisite. `REPLY_REQUIRED`. |
+| P2 | Trace which ordinary users would gain the write under the proposed reuse. Recommend an independently grantable close capability and retain server-side scope, state checks and audit. The frontend corrects its action mapping. `REPLY_REQUIRED`. |

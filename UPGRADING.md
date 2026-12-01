@@ -1,5 +1,11 @@
 # 更新 / Upgrading
 
+## Handoff Bridge 0.1.0-rc.6 / 2026-12-01
+
+Handoff Review 核对现有机制的具体缺口、部署运维与验证成本，并按实际授予对象、业务动作和服务端数据范围判断权限是否适合复用。
+
+Handoff Review grounds proposed mechanisms in uncovered scenarios and their deployment, operations, and verification costs. It checks effective grantees, allowed actions, and server-side data scope when evaluating permission reuse.
+
 ## Handoff Bridge 0.1.0-rc.5 / 2026-12-01
 
 Handoff Review 在读取范围与已确认目标有差异时，核对契约及目标身份可用的读取路径，再判断改动归属。
