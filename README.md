@@ -54,7 +54,7 @@ Supply the material, then start with one sentence; no fixed form is required.
 
 | 插件 / Plugin | 包版本 / Package version | 定位 / Purpose |
 |---|---|---|
-| handoff-bridge | 0.1.0-rc.4 | 中文入口：写交接、查交接、制定接收方案 / Chinese discovery and prompts for three independent handoff Skills |
+| handoff-bridge | 0.1.0-rc.5 | 中文入口：写交接、查交接、制定接收方案 / Chinese discovery and prompts for three independent handoff Skills |
 | review-toolkit | 0.1.0-rc.9 | 三项独立能力；不自动执行，目标客户端另验 / Three independent Skills; no automatic execution, verify in your client |
 | logic-sync | 0.3.0-rc.63 | 三项按需能力：日常主动检查、建库维护、接入引导；目标客户端另验 / Three on-demand Skills: daily checks, knowledge maintenance and setup; verify in your client |
 

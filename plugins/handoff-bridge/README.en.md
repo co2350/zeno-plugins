@@ -44,6 +44,6 @@ Choose handoff-review. Preserve the stated role and the recipient's actual next 
 
 Select Handoff Bridge from the zeno-plugins team source. Existing users disable the three old standalone plugins and verify one effective source per Skill in a fresh context; retain recovery information and never patch caches. Git distribution is not official-directory review.
 The root repository UPGRADING.md announces the first-distribution compatibility deadline. Old paths/catalog entries remain temporarily frozen; expiry never automatically uninstalls a colleague's plugin.
-Bundle 0.1.0-rc.4 carries the reason and supporting observations into forwardable change requests and replies. Retry safety is not inferred from a skipped result. Entry metadata and permissions are unchanged. See [SOURCE.json](SOURCE.json) for provenance and current hashes.
+Bundle 0.1.0-rc.5 checks the contract and authorized read paths before attributing a mismatch between a consumer read and a confirmed outcome. Handoff Review verifies discovery, business keys and authoritative fields for the target identity. See [SOURCE.json](SOURCE.json) for provenance and current hashes.
 
 License: [Apache-2.0](LICENSE). Attribution: [NOTICE](NOTICE).

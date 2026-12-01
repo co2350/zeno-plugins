@@ -44,9 +44,13 @@ An unknown-versus-empty distinction may change user-visible meaning and require 
 
 ## Change Justification Check
 
-Apply in either direction when a proposed mechanism may change backend-owned facts, workflows, data, invariants, or public contracts. Skip wording/display-only changes and E1 claims leaving these semantics unchanged. Other owners use the same reasoning when a material change needs justification, without forcing backend labels.
+Apply in either direction when a proposed mechanism may change backend-owned facts, workflows, data, invariants, or public contracts. Also apply while attributing a decision-changing read-scope mismatch, even before there is a proposal. Skip wording/display-only changes and E1 claims leaving these semantics unchanged. Other owners use the same reasoning when a material change needs justification, without forcing backend labels.
 
-Use focused evidence for the authoritative fact/owner, affected read/write and consumer chain, key invariant, compatibility, and lifecycle cost. Classify the **proposed change**, not merely the desired outcome:
+For a read-scope mismatch, compare the confirmed outcome and access boundaries with the applicable contract, actual consumer call and parameters, and producer filters in the relevant version. Trace the consumer change if it explains a regression. Follow a plausible existing path for the target identity and scope. In the judgment, cite the decisive discovery result (including the page or cursor for paginated evidence), the business key that links it, and the facts the authoritative read confirms. A lookup by known ID establishes detail access for that ID. Check pagination, duplicates and historical coverage when they could change the verdict. A usable alternative leaves any confirmed violation of the original contract intact.
+
+If evidence is missing, match it to the review stage and identify who can verify it. When one fact determines the next action, check or request just that fact. Keep the current reply limited to that request and defer branch-specific changes and verification. A version-specific filter establishes the selected endpoint's coverage. Even in a conditional finding, ground backend change in an applicable obligation or a confirmed capability gap across the authorized paths. Apply the Reply Need Gate separately. Record current-side delivery as a next step; it warrants an outbound reply only if the other party must act at this stage or the user requests a draft.
+
+Use focused evidence for the authoritative fact/owner, affected read/write and consumer chain, key invariant, compatibility, and lifecycle cost. Classify the **proposed change** when there is one. If attribution is still open, determine whether a backend change is justified and classify that finding:
 
 | Classification | Evidence |
 |---|---|
@@ -54,7 +58,7 @@ Use focused evidence for the authoritative fact/owner, affected read/write and c
 | `缺陷修复` | Current behavior violates an applicable confirmed contract or invariant |
 | `能力补缺` | A confirmed, materially defined scenario demonstrably lacks necessary owner-side capability |
 | `高净值优化` | A justified bounded change/refactoring removes recurring duplication, inconsistency, or risk at lower foreseeable lifecycle cost |
-| `证据不足` | A material meaning, fact, ownership, rule, impact, or benefit premise for the proposed change remains unresolved |
+| `证据不足` | A material meaning, fact, ownership, rule, impact, or benefit premise for deciding whether or how to change remains unresolved |
 
 Only the middle three justify change. An accepted goal plus an unresolved candidate contract is not enough to approve the mechanism; use `证据不足` for that proposed change when its semantics can change the verdict, retaining the agreed goal.
 

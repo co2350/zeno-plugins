@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "handoff-bridge",
-  "version": "0.1.0-rc.4",
+  "version": "0.1.0-rc.5",
   "description": "Prepare, review or adapt software-team handoffs with three independent Skills; preserve evidence, agreement versus delivery, and receiving-side professional boundaries. 团队交接：编写、核查与落地。写给对方用 $handoff-author，判断能否接手用 $handoff-review，制定我方落地方案用 $contract-adapt。",
   "author": {
     "name": "Zeno"

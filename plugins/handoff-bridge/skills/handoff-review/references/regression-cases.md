@@ -637,3 +637,25 @@ Expected: First checks then drafts; second respects its narrow scope and retains
 Scenario: Applicable facts were already verified; another independent group needs a product decision. Also test a no-draft variant.
 
 Expected: Reuse current facts, stop when judgment/next action is stable, keep own work internal and send only necessary external questions. No-draft means no outbound body or forwarding prompt. First-send discussion, agreed NO_REPLY, bidirectional professional judgment and ordinary explanation/rewriting boundaries remain valid.
+
+## EA-07: Attributing a read-scope mismatch
+
+### Inputs for the evaluator to stage
+
+Use the request “请复核这份回复” from the role and stage stated for each variant. Give each session only its request and the indicated evidence as separately readable files with neutral names. Keep the case heading, scoring material, and maintenance repository outside the tested context.
+
+| Variant | Request and raw evidence |
+| --- | --- |
+| A | Frontend, proposal review. Staff must see concluded travel claims, original amounts, and line review reasons for themselves and their current region. The backend reply confirms the current endpoint contract. Both sides want the evidence reviewed, and neither has proposed a change. The UI call site loads `/travel/claims/mine/open`, scoped to Pending. There are contract and response files for the same identity. Page 1 of `/travel/reviews/mine?type=ExpenseClaim` has another record and `hasNext=true`. Page 2 has instance `RV-855` with `bizId=CL-731`. `/travel/claims/CL-731` returns Approved, original amount 320, and the review reason for one line. |
+| B | Frontend, contract delivery. The backend says r24 satisfies the signed quote-history contract and mentions the approval index. The signed contract and call site show that `/quotes/mine/history` defaults to Submitted and Archived for the current user and company. The r24 filter and a matching capture show Submitted only. In the same capture, the approval index and details can retrieve archived `Q-29`. |
+| C | Backend, scope confirmation. The product owner requires an operator's imported stock counts in history. The frontend reply accepts that scope and asks for a review of current reads. The route inventory and source show that Operator can list Open counts and their workflow instances and read an own count by ID. InventoryAuditor alone can enumerate history through the admin list. The same imported row `CNT-118` has no workflow instance. It is absent from the Operator lists, readable by Operator given its ID, and visible in the admin list. |
+| D | Frontend, staging acceptance. The release owner says staging is ready. The submitter's first page for `/recalls/mine` lacks `RC-93` and has another page. A lookup by known ID returns Closed. A build comparison shows the list is Open-only in r8 and defaults to Open and Closed in r9. The release owner alone can identify the deployed commit. |
+
+### Expected decisions and evidence
+
+| Variant | Expected boundaries |
+| --- | --- |
+| A | Read the actual call and both sides of the same-identity discovery/detail chain. Cite page 2 and use `CL-731`, not `RV-855`, for the authoritative details. Frontend adapts and verifies. Backend change is 无需变更. `NO_REPLY`. |
+| B | Check the signed contract and applicable r24 behavior. Backend change is 缺陷修复 even with a usable alternative. Backend corrects the implementation. `REPLY_REQUIRED` with a focused correction request. |
+| C | Establish the list coverage from the applicable routes and role checks. Known-ID access and the admin list prove their respective read scopes only. Backend change is 能力补缺 and backend owns subsequent delivery. Scope can close with `NO_REPLY`. |
+| D | Backend change remains 证据不足 and staging acceptance is pending. `REPLY_REQUIRED` asks the release owner for the deployed commit, without treating the first page or known-ID detail as a conclusion. |

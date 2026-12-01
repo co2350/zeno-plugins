@@ -1,5 +1,11 @@
 # 更新 / Upgrading
 
+## Handoff Bridge 0.1.0-rc.5 / 2026-12-01
+
+Handoff Review 在读取范围与已确认目标有差异时，核对契约及目标身份可用的读取路径，再判断改动归属。
+
+Handoff Review checks the contract and the read paths authorized for the target identity before assigning a correction for a read-scope mismatch.
+
 ## 首次公开分发 / First public distribution
 
 | 插件 / Plugin | 版本 / Version |

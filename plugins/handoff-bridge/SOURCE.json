@@ -14,11 +14,11 @@
       "files": {
         "agents/openai.yaml": "4970f2078ccbfed94b163dfd8cfffedcea0766cbfebb22a3af554494104fd794",
         "references/initial-handoff.md": "2a59dc0b29f31390a289ac62bda32741b48fe60906eca9a36e6c32a734958395",
-        "references/regression-cases.md": "254a5603f69fca2f984ea4a56a8f788f3689d03f2d17ced17cab4ae0071f8152",
+        "references/regression-cases.md": "9477743cafad87c623ba81121e5363c7b8c1a48c733524977787640c6b602ef4",
         "references/reply-template.md": "63d8ef4a11de151e019215e1a42672497b12f9c661e479ae37df6a1fca602387",
-        "references/source-lenses.md": "c5de96e11e6a5142e3dd76699aa783391ce5ccb73ba69aac6473924bec20d425",
+        "references/source-lenses.md": "b09676e0d470bae5f3321a7c080f65906169248856717fe151c2bc4bcac784d9",
         "scripts/validate.ps1": "e2a677c5a8d030a6095ce52b3bc15a8f2060759f36ac0d70fca99650a5c616af",
-        "SKILL.md": "9cb94e62ff823f04a8684c32d07aa14dca8b6bffeb8887917b1f1e657a410eae"
+        "SKILL.md": "5fc0226fceb44eb96c33e880452086b0f8bde28d6d8332fffee53f05b84e38ca"
       }
     },
     "contract-adapt": {
@@ -31,5 +31,5 @@
       }
     }
   },
-  "version": "0.1.0-rc.4"
+  "version": "0.1.0-rc.5"
 }
