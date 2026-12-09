@@ -7,6 +7,6 @@ Skill resources are maintained independently from package metadata and user docu
 
 Handoff Bridge groups the frozen handoff-author rc.2, handoff-review rc.5 and contract-adapt rc.2 resources; package-level identity and user documentation are new. Logic Sync remains independent. See plugins/handoff-bridge/SOURCE.json.
 
-Review Toolkit packages independently maintained review-pass, code-quality-pass and scorecard capabilities. No private project knowledge or validation fixtures are distributed. See plugins/review-toolkit/SOURCE.json.
+Review Toolkit packages independently maintained review-pass, code-quality-pass, scorecard and change-impact capabilities. No private project knowledge or validation fixtures are distributed. See plugins/review-toolkit/SOURCE.json.
 
 Logic Sync 0.3.0-rc.59 bundles three on-demand knowledge lifecycle Skills; accepted runtime hashes are recorded in plugins/logic-sync/SOURCE.json. No private project knowledge is distributed.

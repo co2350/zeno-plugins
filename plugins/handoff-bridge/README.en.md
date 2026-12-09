@@ -1,5 +1,7 @@
 # Handoff Bridge
 
+**0.1.0-rc.7 release candidate.** Older Codex CLI readers can discover the three Skills after Desktop installs the package.
+
 Prepare, review or adapt software-team handoffs through three independent Skills in one install, without a mandatory pipeline.
 
 [简体中文](README.md)

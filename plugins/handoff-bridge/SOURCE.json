@@ -1,5 +1,5 @@
 {
-  "scope": "Original display names, default prompts and bilingual descriptions retained. Author and Review guidance updated; per-skill versions identify upstream origins; hashes describe current files.",
+  "scope": "Package-only compatibility update for older Codex readers of desktop installs. Existing Skill resource hashes retain their source versions.",
   "skills": {
     "handoff-author": {
       "version": "0.1.0-rc.2",
@@ -31,5 +31,9 @@
       }
     }
   },
-  "version": "0.1.0-rc.6"
+  "version": "0.1.0-rc.7",
+  "package_sha256": {
+    "plugin.json": "bdce02da119f837d528de4c8fc5e12c8550a53daf07091b44b13a6052e545b02",
+    ".codex-plugin/plugin.json": "5da2ec666afb97de3c05ce6e5c8804d2f9b68f12341d57070abe74dfbd1614fd"
+  }
 }

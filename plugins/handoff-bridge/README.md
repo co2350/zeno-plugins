@@ -1,5 +1,7 @@
 # Handoff Bridge
 
+**0.1.0-rc.7 发布候选版。** 兼容旧 Codex CLI 读取桌面端安装的包。三个交接入口及其正文沿用 rc.6。
+
 为软件团队编写交接、只读评审或分析接收侧落地：一次安装，三项独立 Skill，不强制串联。
 
 [English](README.en.md)

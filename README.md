@@ -31,12 +31,12 @@ Supply the material, then start with one sentence; no fixed form is required.
 
 - [Logic Sync](plugins/logic-sync/README.md)：维护项目业务知识与读取路径 / maintain project business knowledge and retrieval paths.
 
-- [Review Toolkit](plugins/review-toolkit/README.md) / [English](plugins/review-toolkit/README.en.md)：复核、质量与证据评分 / review, quality and evidence-based scoring.
+- [Review Toolkit](plugins/review-toolkit/README.md) / [English](plugins/review-toolkit/README.en.md)：复核、质量、评分与影响分析 / review, quality, scoring and change impact.
 
 ## 使用边界 / Limits
 
-- 推荐三个安装单元：Review Toolkit 提供独立的复核、质量与评分能力；Handoff Bridge 包含三个可独立调用的交接 Skill；Logic Sync 独立。交接三项随插件一起安装／升级，不承诺单项开关，也不要求“编写→评审→适配”的强制流水线。
-  Three recommended install units: Review Toolkit provides independent review, quality and scoring; Handoff Bridge bundles three independently invoked handoff Skills; Logic Sync stays separate. Handoff installation, upgrade and enablement are plugin-level, without a mandatory pipeline.
+- 推荐三个安装单元：Review Toolkit 提供独立的复核、质量、评分与影响分析能力；Handoff Bridge 包含三个可独立调用的交接 Skill；Logic Sync 独立。交接三项随插件一起安装／升级，不承诺单项开关，也不要求“编写→评审→适配”的强制流水线。
+  Three recommended install units: Review Toolkit provides independent review, quality, scoring and change impact; Handoff Bridge bundles three independently invoked handoff Skills; Logic Sync stays separate. Handoff installation, upgrade and enablement are plugin-level, without a mandatory pipeline.
 - Review 先复用适用证据并核对可查事实；我方待办不自动转成向对方追问，真实外部依赖或共同决策仍正常沟通。
   Review reuses applicable evidence and checks accessible facts; own pending work is not automatically an external demand. Real dependencies and joint decisions still warrant communication.
 - 已确认、待开发是有效状态；review 的“无需回复 / NO_REPLY”不等于已经实现或没有后续工作。
@@ -54,8 +54,8 @@ Supply the material, then start with one sentence; no fixed form is required.
 
 | 插件 / Plugin | 包版本 / Package version | 定位 / Purpose |
 |---|---|---|
-| handoff-bridge | 0.1.0-rc.6 | 中文入口：写交接、查交接、制定接收方案 / Chinese discovery and prompts for three independent handoff Skills |
-| review-toolkit | 0.1.0-rc.9 | 三项独立能力；不自动执行，目标客户端另验 / Three independent Skills; no automatic execution, verify in your client |
+| handoff-bridge | 0.1.0-rc.7 | 中文入口：写交接、查交接、制定接收方案 / Chinese discovery and prompts for three independent handoff Skills |
+| review-toolkit | 0.1.0-rc.10 | 四项独立能力，客户端按来源验证 / Four independent Skills, verify discovery and behavior in each client |
 | logic-sync | 0.3.0-rc.63 | 三项按需能力：日常主动检查、建库维护、接入引导；目标客户端另验 / Three on-demand Skills: daily checks, knowledge maintenance and setup; verify in your client |
 
 版本是包版本，不是业务契约或部署版本。上表描述仓库内容，不证明远端来源已同步、用户已安装或通过平台审核。新包核心来自已验收候选；包安装来源仍应在目标客户端单独核验。
@@ -111,6 +111,7 @@ Distributions contain plugins, marketplace metadata, user documentation and lice
 
 ## Review Toolkit 最简示例 / Minimal examples
 
+- `查哪些现用模板还引用旧链接。` / `Which active templates still reference the old link?`
 - `最终复核这份计划，只读。` / `Give this plan a final read-only review.`
 - `检查本次改动的长期可维护性，只读。` / `Review maintainability without editing.`
 - `给这份设计打分，未知不折算总分。` / `Score this design; leave unsupported dimensions unknown.`

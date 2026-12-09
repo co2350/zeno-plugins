@@ -1,0 +1,25 @@
+{
+  "name": "review-toolkit",
+  "version": "0.1.0-rc.10",
+  "description": "Four independent Skills for review, code quality, scoring and downstream change impact. 复核方案、检查代码质量、评分或分析变更影响。",
+  "author": {
+    "name": "Zeno"
+  },
+  "license": "Apache-2.0",
+  "interface": {
+    "displayName": "Review Toolkit",
+    "shortDescription": "Review, quality, scoring and change impact / 复核、质量、评分与影响分析",
+    "longDescription": "Use Review Pass, Code Quality Pass, Scorecard or Change Impact independently. Trace downstream uses of changes to shared fields, sources and templates. Review designs, plans and delivery evidence; assess maintainability through lifecycle value rather than line count; score supported dimensions without inventing an overall result from unknowns. On request, draft plan-bound execution authorization without starting a Goal. Project rules, knowledge evidence and specialist boundaries remain primary. Installing grants no edit, Git, database, message or deployment authority. No required pipeline, hooks, MCP server or knowledge service. 中文用法：复核方案或交付用 $review-pass，看代码改动用 $code-quality-pass，明确要分数用 $scorecard，核对变更使用方用 $change-impact。",
+    "developerName": "Zeno",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "最终复核这份实施计划，只读，区分需要修改与尚缺证据。",
+      "检查本次改动的长期可维护性，只读；必要时建议重构，不直接修改。",
+      "Score this design out of 100; distinguish supported dimensions from unknown implementation evidence."
+    ]
+  }
+}

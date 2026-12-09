@@ -1,5 +1,7 @@
 # Review Toolkit
 
+**0.1.0-rc.10 release candidate.** Change Impact traces actual consumers of shared fields, sources or templates. The project owns validation and permissions. Check discovery, loaded source and a representative task in a fresh session.
+
 **0.1.0-rc.9:** Selecting files does not select delta-only review. Explain material design and maintenance tradeoffs in the first response, within the existing report.
 
 **0.1.0-rc.8:** Original display names and default prompts are restored. Descriptions include Chinese usage examples. Execution instructions are unchanged.
@@ -47,15 +49,16 @@ Accepted runtime bytes are distributed unchanged. Scoped regression, independent
 
 [简体中文](README.md)
 
-Review plans and delivery, improve code quality, and score from evidence: three independent skills in one plugin, not a mandatory pipeline.
+Choose one of four independent skills to review plans or delivery, assess code quality, score from evidence or trace downstream impact.
 
 ## Minimal examples
 
+- **Change Impact:** `Which active reports use the export column that is being renamed?`
 - **Review Pass:** `Give this implementation plan a final read-only review. Is it ready for execution preparation?`
 - **Code Quality Pass:** `Review the maintainability of this task's changes without editing. Compare keeping, local improvement and justified restructuring.`
 - **Scorecard:** `Score this design out of 100. Do not treat design quality as implementation evidence.`
 
-You can also explicitly invoke `$review-pass`, `$code-quality-pass` or `$scorecard`. Natural selection depends on the client discovering and choosing the skill; an installed listing does not guarantee invocation on every request.
+You can also explicitly invoke `$review-pass`, `$code-quality-pass`, `$scorecard` or `$change-impact`. Natural selection depends on the client discovering and choosing the skill; an installed listing does not guarantee invocation on every request.
 
 ## Complete examples
 

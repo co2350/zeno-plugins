@@ -2,6 +2,10 @@
 
 ## Handoff Bridge 0.1.0-rc.6 / 2026-12-01
 
+Review Toolkit rc.10、Handoff Bridge rc.7 随包提供旧 Codex 兼容清单。修改根 plugin.json 后运行 `node scripts/sync-codex-manifests.cjs --write` 生成，再无参数运行核对。版本、源码指纹及新会话的实际来源分别验证。
+
+**0.1.0-rc.10 发布候选版。** 新增只读 `change-impact`，用于判断共享字段、材料或引用变更会影响谁。项目继续决定选测与授权。升级后在新会话分别核对四项入口、实际加载来源及使用方判断。
+
 Handoff Review 核对现有机制的具体缺口、部署运维与验证成本，并按实际授予对象、业务动作和服务端数据范围判断权限是否适合复用。
 
 Handoff Review grounds proposed mechanisms in uncovered scenarios and their deployment, operations, and verification costs. It checks effective grantees, allowed actions, and server-side data scope when evaluating permission reuse.

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Change Impact"
+  short_description: "沿实际引用判断变更影响 / Trace downstream consumers of a change"
+  default_prompt: "Use $change-impact to identify affected uses, supported exclusions and unresolved downstream dependencies."
+policy:
+  allow_implicit_invocation: true

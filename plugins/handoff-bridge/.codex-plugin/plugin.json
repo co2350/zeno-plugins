@@ -1,0 +1,27 @@
+{
+  "name": "handoff-bridge",
+  "version": "0.1.0-rc.7",
+  "description": "Prepare, review or adapt software-team handoffs with three independent Skills; preserve evidence, agreement versus delivery, and receiving-side professional boundaries. 团队交接：编写、核查与落地。写给对方用 $handoff-author，判断能否接手用 $handoff-review，制定我方落地方案用 $contract-adapt。",
+  "author": {
+    "name": "Zeno"
+  },
+  "license": "Apache-2.0",
+  "interface": {
+    "displayName": "Handoff Bridge",
+    "shortDescription": "Prepare, review, adapt / 编写、评审与接收侧落地",
+    "longDescription": "One install packages Handoff Author, Handoff Review and Contract Adapt. Use each independently for the next action: produce handoffs, inspect evidence and agreement, or analyze receiving-side implementation. Supports frontend-to-backend, backend-to-frontend, product, QA and operations. Existing project formats and authority remain primary. Evidence gaps on your side lead to focused checks, not automatic demands for another party. Agreement does not mean implementation, deployment or acceptance; no-objection cases avoid ritual reply drafts. Review stays read-only and Adapt defaults to analysis. Installing the bundle grants no file, code, Git, database, message or deployment permission. No mandatory pipeline, MCP or Hooks; Logic Sync remains separate. 中文用法：写给对方用 $handoff-author，判断能否接手用 $handoff-review，制定我方落地方案用 $contract-adapt。",
+    "developerName": "Zeno",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "请把这些已验证变更整理成给接收团队的交接材料，分清确认与交付状态。",
+      "请只读复核这份交接；我方证据不足时先建议核对，无异议不写回复稿。",
+      "Analyze how our receiving team should adapt this handoff using existing capabilities; do not implement yet."
+    ],
+    "composerIcon": "./assets/icon.svg",
+    "logo": "./assets/icon.svg"
+  }
+}

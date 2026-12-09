@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "review-toolkit",
-  "version": "0.1.0-rc.9",
-  "description": "Three independent Skills for evidence-led review, lifecycle code quality and evidence-based scoring, with optional plan-bound execution authorization drafts. 方案复核、代码质量与评分。复核方案或交付用 $review-pass，看代码改动用 $code-quality-pass，明确要分数用 $scorecard。",
+  "version": "0.1.0-rc.10",
+  "description": "Four independent Skills for review, code quality, scoring and downstream change impact. 复核方案、检查代码质量、评分或分析变更影响。",
   "author": {
     "name": "Zeno"
   },
@@ -12,14 +12,15 @@
     "code-quality",
     "scorecard",
     "planning",
-    "maintainability"
+    "maintainability",
+    "change-impact"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Review Toolkit",
-        "shortDescription": "Review, improve, score / 复核、质量与评分",
-        "longDescription": "Use Review Pass, Code Quality Pass or Scorecard independently. Review designs, plans and delivery evidence; assess maintainability through lifecycle value rather than line count; score supported dimensions without inventing an overall result from unknowns. On request, draft plan-bound execution authorization without starting a Goal. Project rules, knowledge evidence and specialist boundaries remain primary. Installing grants no edit, Git, database, message or deployment authority. No required pipeline, hooks, MCP server or knowledge service. 中文用法：复核方案或交付用 $review-pass，看代码改动用 $code-quality-pass，明确要分数用 $scorecard。",
+        "shortDescription": "Review, quality, scoring and change impact / 复核、质量、评分与影响分析",
+        "longDescription": "Use Review Pass, Code Quality Pass, Scorecard or Change Impact independently. Trace downstream uses of changes to shared fields, sources and templates. Review designs, plans and delivery evidence; assess maintainability through lifecycle value rather than line count; score supported dimensions without inventing an overall result from unknowns. On request, draft plan-bound execution authorization without starting a Goal. Project rules, knowledge evidence and specialist boundaries remain primary. Installing grants no edit, Git, database, message or deployment authority. No required pipeline, hooks, MCP server or knowledge service. 中文用法：复核方案或交付用 $review-pass，看代码改动用 $code-quality-pass，明确要分数用 $scorecard，核对变更使用方用 $change-impact。",
         "developerName": "Zeno",
         "category": "Developer Tools",
         "capabilities": [
@@ -35,8 +36,8 @@
       "publication": {
         "translations": {
           "zh-CN": {
-            "subtitle": "通用复核、代码质量与证据评分",
-            "description": "三项独立能力：复核方案与交付、评价长期代码质量、按证据评分。保留项目专业规则；缺证据先核对，未知不折算总分。按请求起草计划绑定的一次性授权，不自动启动执行，无强制流水线。"
+            "subtitle": "通用复核、质量、评分与变更影响",
+            "description": "四个独立入口覆盖方案与交付复核、代码质量、证据评分及共享对象的影响判断。按任务选择，保留项目授权与验证要求。"
           }
         }
       }
