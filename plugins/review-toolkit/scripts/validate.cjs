@@ -6,7 +6,7 @@ const args = process.argv.slice(2);
 function option(name) { const i = args.indexOf(name); return i < 0 ? null : args[i + 1]; }
 const yaml = require(option('--yaml-module') || 'yaml');
 const root = path.resolve(__dirname, '..');
-const allowed = new Set(['review-pass', 'code-quality-pass', 'scorecard', 'change-impact']);
+const allowed = new Set(['review-pass', 'code-quality-pass', 'scorecard', 'change-impact', 'test-value-review']);
 const requested = option('--skills');
 const selected = requested ? requested.split(',') : [...allowed];
 function assert(condition, message) { if (!condition) throw new Error(message); }

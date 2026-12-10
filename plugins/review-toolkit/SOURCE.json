@@ -1,31 +1,11 @@
 {
   "schema": 1,
-  "version": "0.1.0-rc.10",
-  "candidate_revision": "change-impact-r1",
+  "version": "0.1.0-rc.12",
+  "candidate_revision": "test-retention-grading-r2",
   "status": "Release candidate; target-client behavior requires separate observation.",
   "runtime_sha256": {
     "references/review-principles.md": "a699597d9cc8d8cdf1a31209c9f6d9bc35067812705a6db31e5acbbbb2620eb3",
-    "scripts/validate.cjs": "b438a9e57e17cfb2257168459fa87ef21c9d00761513a439349c856b5895dde6",
-    "skills/change-impact/SKILL.md": "183885386a03ffac88f1235f559f1cab09d5c4d5f9c29cb1e54a060c76cce28b",
-    "skills/change-impact/agents/openai.yaml": "69ffdef6d5e74d6c46787dc5b7b722b65339830c725531e30388d4d1b9d1d362",
-    "skills/code-quality-pass/SKILL.md": "3fdf67b70418c1e2b62b205d444c2f57efc525ade5baf33e66309675dc6547f4",
-    "skills/code-quality-pass/agents/openai.yaml": "cbaf50a7845a46e2cd1b1a56aa7c290cde96359313858032b27570e73934f8e2",
-    "skills/review-pass/SKILL.md": "c267677c12e1255a51efd9337bf24395b0448c69879e2d528e02f60fbbce6eca",
-    "skills/review-pass/agents/openai.yaml": "3b4734bc9a70fb61eace528022f1dda8b67e7a2d567e4330f8ed83277a9f34ce",
-    "skills/review-pass/references/execution-handoff.md": "d3dec02106493f6a9239c6e8ac8748ccd748bb020ef083aae19c388eedbe6fe7",
-    "skills/scorecard/SKILL.md": "b38babaee91202cf7c0a5fd134c54afd163e2f481a1602a7fda58f27ca6cd082",
-    "skills/scorecard/agents/openai.yaml": "e777244c2eed0afe35b1195b4755df7b2b8f5fe098c90c0a5c8483efe3309c20",
-    "skills/scorecard/references/specialized-rubrics.md": "586a10de51e54c192a02af4c2449349a2c5e7d9a9dd741662a9f68eedf9fad51"
-  },
-  "files_sha256": {
-    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-    "NOTICE": "324434bdc16edc610cbfe7fd4e1d962fbaa7ddc02e00294e54a4a523552734bf",
-    "README.en.md": "e96462eb40c396c43d00e86d6f33901a96bcae3d876a1f5a0cdf32e4642af8d6",
-    "README.md": "557d7b5c02f62b2d3c11f23fa6138de3e078f5aeb25da66f855fefc74d64e2ec",
-    "UPGRADING.md": "87fa1792166f7147f5ed9e2b4ba6d41a4eff0092979c8955fc3035c88d567e1b",
-    "plugin.json": "99ec09887d9a30a8964a44f8e08935edbbde1baf9ce137b477987ffe51a04041",
-    "references/review-principles.md": "a699597d9cc8d8cdf1a31209c9f6d9bc35067812705a6db31e5acbbbb2620eb3",
-    "scripts/validate.cjs": "b438a9e57e17cfb2257168459fa87ef21c9d00761513a439349c856b5895dde6",
+    "scripts/validate.cjs": "e80f08bace49f102d2ec2c3ac296028db23a3e854b2af027567f8b54aee4c968",
     "skills/change-impact/SKILL.md": "183885386a03ffac88f1235f559f1cab09d5c4d5f9c29cb1e54a060c76cce28b",
     "skills/change-impact/agents/openai.yaml": "69ffdef6d5e74d6c46787dc5b7b722b65339830c725531e30388d4d1b9d1d362",
     "skills/code-quality-pass/SKILL.md": "3fdf67b70418c1e2b62b205d444c2f57efc525ade5baf33e66309675dc6547f4",
@@ -36,9 +16,33 @@
     "skills/scorecard/SKILL.md": "b38babaee91202cf7c0a5fd134c54afd163e2f481a1602a7fda58f27ca6cd082",
     "skills/scorecard/agents/openai.yaml": "e777244c2eed0afe35b1195b4755df7b2b8f5fe098c90c0a5c8483efe3309c20",
     "skills/scorecard/references/specialized-rubrics.md": "586a10de51e54c192a02af4c2449349a2c5e7d9a9dd741662a9f68eedf9fad51",
-    ".codex-plugin/plugin.json": "94f39c0cf736e08d59c88df4676ab25655d37008656d8fc02b73c45e975fc1d6"
+    "skills/test-value-review/SKILL.md": "f8314692a130e2bf23cd81024221f6ad5b2e4865d892aac662da1b727c947899",
+    "skills/test-value-review/agents/openai.yaml": "099681718e4649a42d7628af1ba8716a48600cbb4a4976d5c7b616ca308d4691"
   },
-  "scope": "Adds independently invocable read-only change-impact; updates discovery copy and default structural validation. Includes generated Codex compatibility metadata for shared installs.",
+  "files_sha256": {
+    ".codex-plugin/plugin.json": "6203d7d9ae00676bc3032ac832d0cdb168b110f0e2683d6d99890f81ec5a5b95",
+    "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "NOTICE": "9945955a966e48ed96fd1944d25c7d367761b80ca8f4686295cd5eb61e1b2c1f",
+    "README.en.md": "a75680d82ba78d5264328e98c6999b65dbb535239ff10601e26f0b725066beab",
+    "README.md": "de8c3457c8ea87590ae62d5875b32bad61d6b8cd39ac71895c29848b732bb0eb",
+    "UPGRADING.md": "7721a801be8133c47523f646f1621f0da03c65773f30643983f71b9454b27287",
+    "plugin.json": "adaec01b2b653d8597dd09340950d414b9b9ae0a44d051ce9ff897fd6012c3c3",
+    "references/review-principles.md": "a699597d9cc8d8cdf1a31209c9f6d9bc35067812705a6db31e5acbbbb2620eb3",
+    "scripts/validate.cjs": "e80f08bace49f102d2ec2c3ac296028db23a3e854b2af027567f8b54aee4c968",
+    "skills/change-impact/SKILL.md": "183885386a03ffac88f1235f559f1cab09d5c4d5f9c29cb1e54a060c76cce28b",
+    "skills/change-impact/agents/openai.yaml": "69ffdef6d5e74d6c46787dc5b7b722b65339830c725531e30388d4d1b9d1d362",
+    "skills/code-quality-pass/SKILL.md": "3fdf67b70418c1e2b62b205d444c2f57efc525ade5baf33e66309675dc6547f4",
+    "skills/code-quality-pass/agents/openai.yaml": "cbaf50a7845a46e2cd1b1a56aa7c290cde96359313858032b27570e73934f8e2",
+    "skills/review-pass/SKILL.md": "c267677c12e1255a51efd9337bf24395b0448c69879e2d528e02f60fbbce6eca",
+    "skills/review-pass/agents/openai.yaml": "3b4734bc9a70fb61eace528022f1dda8b67e7a2d567e4330f8ed83277a9f34ce",
+    "skills/review-pass/references/execution-handoff.md": "d3dec02106493f6a9239c6e8ac8748ccd748bb020ef083aae19c388eedbe6fe7",
+    "skills/scorecard/SKILL.md": "b38babaee91202cf7c0a5fd134c54afd163e2f481a1602a7fda58f27ca6cd082",
+    "skills/scorecard/agents/openai.yaml": "e777244c2eed0afe35b1195b4755df7b2b8f5fe098c90c0a5c8483efe3309c20",
+    "skills/scorecard/references/specialized-rubrics.md": "586a10de51e54c192a02af4c2449349a2c5e7d9a9dd741662a9f68eedf9fad51",
+    "skills/test-value-review/SKILL.md": "f8314692a130e2bf23cd81024221f6ad5b2e4865d892aac662da1b727c947899",
+    "skills/test-value-review/agents/openai.yaml": "099681718e4649a42d7628af1ba8716a48600cbb4a4976d5c7b616ca308d4691"
+  },
+  "scope": "Read-only retention grading for new and existing tests. Project vocabulary and validation requirements take precedence.",
   "previous_acceptance": {
     "version": "0.1.0-rc.6",
     "candidate_revision": "execution-mode-precedence-r1",
@@ -50,5 +54,5 @@
       "acceptance_manifest_sha256": "28f9a34a0a654dcf36930bc6abd891e67dc8ee6ae478ddf667fed3211d05ee03"
     }
   },
-  "source_baseline_commit": "123e453eba221a2701bd8cdaa9dd2a6bebf8e897"
+  "source_baseline_commit": "c3630473384853b0d715add0bc49954e87fcc71b"
 }

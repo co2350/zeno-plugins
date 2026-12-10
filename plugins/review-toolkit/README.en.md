@@ -1,6 +1,6 @@
 # Review Toolkit
 
-**0.1.0-rc.10 release candidate.** Change Impact traces actual consumers of shared fields, sources or templates. The project owns validation and permissions. Check discovery, loaded source and a representative task in a fresh session.
+**0.1.0-rc.12 release candidate.** Test Value Review classifies new and existing software tests by retention value. It uses project categories when available, otherwise core protection, ongoing regression, transitional checks and diagnostic probes.
 
 **0.1.0-rc.9:** Selecting files does not select delta-only review. Explain material design and maintenance tradeoffs in the first response, within the existing report.
 
@@ -49,16 +49,17 @@ Accepted runtime bytes are distributed unchanged. Scoped regression, independent
 
 [简体中文](README.md)
 
-Choose one of four independent skills to review plans or delivery, assess code quality, score from evidence or trace downstream impact.
+Choose one of five independent skills to review plans or delivery, assess code quality, score from evidence, trace downstream impact or classify tests by retention value.
 
 ## Minimal examples
 
+- **Test Value Review:** `Grade these tests by retention value and explain when temporary coverage can retire.`
 - **Change Impact:** `Which active reports use the export column that is being renamed?`
 - **Review Pass:** `Give this implementation plan a final read-only review. Is it ready for execution preparation?`
 - **Code Quality Pass:** `Review the maintainability of this task's changes without editing. Compare keeping, local improvement and justified restructuring.`
 - **Scorecard:** `Score this design out of 100. Do not treat design quality as implementation evidence.`
 
-You can also explicitly invoke `$review-pass`, `$code-quality-pass`, `$scorecard` or `$change-impact`. Natural selection depends on the client discovering and choosing the skill; an installed listing does not guarantee invocation on every request.
+You can also explicitly invoke `$review-pass`, `$code-quality-pass`, `$scorecard`, `$change-impact` or `$test-value-review`. Natural selection depends on the client discovering and choosing the skill; an installed listing does not guarantee invocation on every request.
 
 ## Complete examples
 

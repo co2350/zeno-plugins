@@ -1,5 +1,7 @@
 # 更新 / Upgrading
 
+**0.1.0-rc.12 发布候选版。** 用 `test-value-review` 判断新增和存量软件测试的保留价值。默认按核心保护、持续回归、阶段保障、临时验证分级；已有项目分类时沿用该分类。项目决定验证和授权。
+
 ## Handoff Bridge 0.1.0-rc.6 / 2026-12-01
 
 Review Toolkit rc.10、Handoff Bridge rc.7 随包提供旧 Codex 兼容清单。修改根 plugin.json 后运行 `node scripts/sync-codex-manifests.cjs --write` 生成，再无参数运行核对。版本、源码指纹及新会话的实际来源分别验证。

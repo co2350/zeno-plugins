@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "review-toolkit",
-  "version": "0.1.0-rc.10",
-  "description": "Four independent Skills for review, code quality, scoring and downstream change impact. 复核方案、检查代码质量、评分或分析变更影响。",
+  "version": "0.1.0-rc.12",
+  "description": "Five independent Skills for review, code quality, scoring, downstream impact and software test retention grading. 复核方案、检查代码质量、评分、分析变更影响和测试价值分级。",
   "author": {
     "name": "Zeno"
   },
@@ -13,14 +13,15 @@
     "scorecard",
     "planning",
     "maintainability",
-    "change-impact"
+    "change-impact",
+    "test-value-review"
   ],
   "extensions": {
     "com.openai": {
       "interface": {
         "displayName": "Review Toolkit",
-        "shortDescription": "Review, quality, scoring and change impact / 复核、质量、评分与影响分析",
-        "longDescription": "Use Review Pass, Code Quality Pass, Scorecard or Change Impact independently. Trace downstream uses of changes to shared fields, sources and templates. Review designs, plans and delivery evidence; assess maintainability through lifecycle value rather than line count; score supported dimensions without inventing an overall result from unknowns. On request, draft plan-bound execution authorization without starting a Goal. Project rules, knowledge evidence and specialist boundaries remain primary. Installing grants no edit, Git, database, message or deployment authority. No required pipeline, hooks, MCP server or knowledge service. 中文用法：复核方案或交付用 $review-pass，看代码改动用 $code-quality-pass，明确要分数用 $scorecard，核对变更使用方用 $change-impact。",
+        "shortDescription": "Review, quality, scoring, impact and test value / 复核、质量、评分、影响与测试分级",
+        "longDescription": "Use Review Pass, Code Quality Pass, Scorecard, Change Impact or Test Value Review independently. Classify new and existing tests by retention value, compare remaining coverage and check exit conditions. Trace downstream uses of changes to shared fields, sources and templates. Review designs, plans and delivery evidence; assess maintainability through lifecycle value rather than line count; score supported dimensions without inventing an overall result from unknowns. On request, draft plan-bound execution authorization without starting a Goal. Project rules, knowledge evidence and specialist boundaries remain primary. Installing grants no edit, Git, database, message or deployment authority. No required pipeline, hooks, MCP server or knowledge service. 中文用法：复核方案或交付用 $review-pass，看代码改动用 $code-quality-pass，明确要分数用 $scorecard，核对变更使用方用 $change-impact，测试价值分级用 $test-value-review。",
         "developerName": "Zeno",
         "category": "Developer Tools",
         "capabilities": [

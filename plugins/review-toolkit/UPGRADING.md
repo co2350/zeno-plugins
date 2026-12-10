@@ -1,5 +1,9 @@
 # Review Toolkit migration / 迁移说明
 
+**0.1.0-rc.12 发布候选版。** 用 `test-value-review` 判断新增和存量软件测试的保留价值。默认按核心保护、持续回归、阶段保障、临时验证分级；已有项目分类时沿用该分类。项目决定验证和授权。
+
+**0.1.0-rc.12 release candidate.** Test Value Review classifies new and existing software tests by retention value. It uses project categories when available, otherwise core protection, ongoing regression, transitional checks and diagnostic probes.
+
 本版本附带从根 plugin.json 生成的旧 Codex 兼容清单，用于桌面安装与旧 CLI 共用缓存的环境。
 
 **0.1.0-rc.10 发布候选版。** 新增只读 `change-impact`，用于判断共享字段、材料或引用变更会影响谁。项目继续决定选测与授权。升级后在新会话分别核对四项入口、实际加载来源及使用方判断。
@@ -95,12 +99,12 @@ Accepted runtime bytes are distributed unchanged. Scoped regression, independent
 
 ## 中文
 
-可独立调用四个入口：`review-pass`、`code-quality-pass`、`scorecard`、`change-impact`。Handoff Bridge 与 Logic Sync 保持独立，无需为安装本包重写项目规则。
+可独立调用五个入口：`review-pass`、`code-quality-pass`、`scorecard`、`change-impact`、`test-value-review`。Handoff Bridge 与 Logic Sync 保持独立，无需为安装本包重写项目规则。
 
 从单项全局 Skill 迁移时：
 
 1. 先保存旧 `code-quality-pass`、`scorecard` 的完整文件集与指纹，记录是否还有同名项目/插件来源；不覆盖未知内容。
-2. 用正常客户端安装团队包。确认四项被发现且包内共享引用可读取，再退役同名重复有效入口；不要直接编辑缓存。
+2. 用正常客户端安装团队包。确认五项被发现且包内共享引用可读取，再退役同名重复有效入口；不要直接编辑缓存。
 3. 在新会话核对实际读取来源和代表性行为。列表可见不代表已调用，旧会话也不证明新资源已加载。
 4. 恢复时仅恢复本次改变的目标，先检查当前指纹/状态仍为本次最后写入值；出现后续用户改动则保留并核对，不覆盖。已推送的 Git 历史不会因本地恢复自动撤销。
 
@@ -110,7 +114,7 @@ Accepted runtime bytes are distributed unchanged. Scoped regression, independent
 
 ## English
 
-This bundle contains four independent entry points. Handoff Bridge and Logic Sync remain separate. Installing it does not require rewriting project rules.
+This bundle contains five independent entry points. Handoff Bridge and Logic Sync remain separate. Installing it does not require rewriting project rules.
 
 Back up complete existing same-name global Skills and record their fingerprints and active sources. Install through the normal client; verify discovery and shared references before retiring duplicates. Use a fresh conversation to inspect actual loaded sources and representative behavior. Do not edit plugin caches directly.
 

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Test Value Review"
+  short_description: "给软件测试分级，判断哪些应长期保留、阶段退出或合并"
+  default_prompt: "Use $test-value-review to classify these software tests by retention value and explain what protection would be lost by removing them."
+policy:
+  allow_implicit_invocation: true
