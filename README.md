@@ -33,10 +33,12 @@ Supply the material, then start with one sentence; no fixed form is required.
 
 - [Review Toolkit](plugins/review-toolkit/README.md) / [English](plugins/review-toolkit/README.en.md)：复核、质量、评分、影响分析和测试价值分级 / review, quality, scoring, change impact and test value review.
 
+- [Issue Pilot](plugins/issue-pilot/README.md) / [English](plugins/issue-pilot/README.en.md) · 交互式单任务只读预检与 Git 拟稿候选，桌面端待试用 / Interactive preflight and Git drafts (candidate, desktop trial pending).
+
 ## 使用边界 / Limits
 
-- 推荐三个安装单元：Review Toolkit 提供独立的复核、质量、评分、影响分析和测试价值分级能力；Handoff Bridge 包含三个可独立调用的交接 Skill；Logic Sync 独立。交接三项随插件一起安装／升级，不承诺单项开关，也不要求“编写→评审→适配”的强制流水线。
-  Three recommended install units: Review Toolkit provides independent review, quality, scoring, change impact and test value review; Handoff Bridge bundles three independently invoked handoff Skills; Logic Sync stays separate. Handoff installation, upgrade and enablement are plugin-level, without a mandatory pipeline.
+- 市场包含三个现有安装单元和独立的 Issue Pilot 候选。Review Toolkit 提供独立的复核、质量、评分、影响分析和测试价值分级能力；Handoff Bridge 包含三个可独立调用的交接 Skill；Logic Sync 独立。交接三项随插件一起安装／升级，不承诺单项开关，也不要求“编写→评审→适配”的强制流水线。
+  The catalog includes three existing plugins and an independent Issue Pilot candidate. Review Toolkit provides independent review, quality, scoring, change impact and test value review; Handoff Bridge bundles three independently invoked handoff Skills; Logic Sync stays separate. Handoff installation, upgrade and enablement are plugin-level, without a mandatory pipeline.
 - Review 先复用适用证据并核对可查事实；我方待办不自动转成向对方追问，真实外部依赖或共同决策仍正常沟通。
   Review reuses applicable evidence and checks accessible facts; own pending work is not automatically an external demand. Real dependencies and joint decisions still warrant communication.
 - 已确认、待开发是有效状态；review 的“无需回复 / NO_REPLY”不等于已经实现或没有后续工作。
@@ -57,6 +59,7 @@ Supply the material, then start with one sentence; no fixed form is required.
 | handoff-bridge | 0.1.0-rc.7 | 中文入口：写交接、查交接、制定接收方案 / Chinese discovery and prompts for three independent handoff Skills |
 | review-toolkit | 0.1.0-rc.12 | 五项独立能力，客户端按来源验证 / Five independent Skills, verify discovery and behavior in each client |
 | logic-sync | 0.3.0-rc.63 | 三项按需能力：日常主动检查、建库维护、接入引导；目标客户端另验 / Three on-demand Skills: daily checks, knowledge maintenance and setup; verify in your client |
+| issue-pilot | 0.1.0-rc.6 | 交互式单任务只读预检与 Git 拟稿，桌面端待试用 / Interactive read-only preflight for one issue and Git drafts, desktop trial pending |
 
 版本是包版本，不是业务契约或部署版本。上表描述仓库内容，不证明远端来源已同步、用户已安装或通过平台审核。新包核心来自已验收候选；包安装来源仍应在目标客户端单独核验。
 

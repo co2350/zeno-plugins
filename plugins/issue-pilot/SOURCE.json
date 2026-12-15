@@ -1,0 +1,24 @@
+{
+  "name": "issue-pilot",
+  "version": "0.1.0-rc.6",
+  "files_sha256": {
+    ".codex-plugin/plugin.json": "9e76a9b6155527c3001c5cb44ada82ad60af0116bc52aa9c321eb3566fa9f0c9",
+    "LICENSE": "3ddf9be5c28fe27dad143a5dc76eea25222ad1dd68934a047064e56ed2fa40c5",
+    "NOTICE": "d9ec673a88ebfffa594daa8cea386e1dfe55703622a8a1030ba2c0ca8d6fd43e",
+    "README.en.md": "30ab509f32188a8b47079eb0ee945eb46cabc8b2f28b1d6c9d36d3812e29ac8c",
+    "README.md": "a956d7d038f8cec9cfe2878fa8ba290ca58035dd9be5c27c04f7d502f1acb2d6",
+    "UPGRADING.md": "14db67cf6e54c4a18b96f33f7deecb3ef1a5f79db2504d048001b83f373e2760",
+    "assets/icon.svg": "4ff04dd0ae8d5006127251bec663aeca9a660ac52385fb4cdebf724ec381e188",
+    "plugin.json": "a639524c65776414d84a2cc9e678f5656e9c5bae080c438d211350aafae06611",
+    "references/git-workflow.md": "e094b18721aac4faee374ca9cc3ed100fd5b0fb58bb0f3abe5ca4794a4c2168b",
+    "references/project-configuration.md": "cc6ef5424f293d517c9c1afb857bdf6ecb88eb8f3b7bfe47362cf4380c377546",
+    "references/youtrack.md": "2d07ecf517b5709ee178f8cb7d2a0150d483215b74f0083f2bbadccbbc26e9e8",
+    "schemas/project.schema.json": "491fd794deba13e2f5f9b5a827944210f483a25a96b55fd33f6e04fcb69aabcf",
+    "scripts/git_context.cjs": "ee88eae4fe9c0da675a207f8581f90c99fa13866194d59eadee41a622c17fe20",
+    "scripts/git_plan.cjs": "a8ac35b8878ea42439a3e988292893f8953462815a9790fed9a506ab23e7b720",
+    "scripts/issue_pilot.cjs": "d16d2d974990395c269dd91360a8abab9196e07b0b50b9c8b2f8643f538e3fdb",
+    "scripts/task_context.cjs": "b520185f3e4ba07bb81c2a6b06480bfa81f4319ca5e13772f20b00821c16d616",
+    "skills/issue-pilot/SKILL.md": "8d87a12d64f370546821c94ce98d9b4218ce64bbb3b593aaf175376e79a38054",
+    "skills/issue-pilot/agents/openai.yaml": "bbf93c70403fb210ea826cfd811616b1c82f1d82199568a3ee6330068d6e7012"
+  }
+}

@@ -1,3 +1,9 @@
+# Issue Pilot 0.1.0-rc.6 · 交互预检候选 / Interactive preflight candidate
+
+第四个独立插件仅提供交互式只读预检和按需拟稿。无人审批的非交互自然语言预检不受支持。桌面端待试用，原插件无需迁移。见[候选验证与回退](plugins/issue-pilot/UPGRADING.md)。
+
+Interactive read-only preflight and optional drafts. Unattended natural language checks without approvals are unsupported. Desktop trials are pending. No migration for existing plugins.
+
 # 更新 / Upgrading
 
 **0.1.0-rc.12 发布候选版。** 用 `test-value-review` 判断新增和存量软件测试的保留价值。默认按核心保护、持续回归、阶段保障、临时验证分级；已有项目分类时沿用该分类。项目决定验证和授权。

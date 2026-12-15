@@ -1,0 +1,6 @@
+interface:
+  display_name: "Issue Pilot"
+  short_description: "核对单个 YouTrack 任务的开发条件，按需拟写 Git 分支名和提交标题"
+  default_prompt: "用 $issue-pilot:issue-pilot 检查 EDU-17 是否可以开始开发，只做预检。"
+policy:
+  allow_implicit_invocation: true

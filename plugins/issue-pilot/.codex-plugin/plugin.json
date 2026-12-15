@@ -1,0 +1,23 @@
+{
+  "name": "issue-pilot",
+  "version": "0.1.0-rc.6",
+  "description": "Read-only YouTrack task readiness, Git context and draft names for a single issue. 核对任务、需求、依赖、设计与 Git 现状，按需拟写分支名和提交标题。",
+  "author": {
+    "name": "Zeno"
+  },
+  "license": "Apache-2.0",
+  "interface": {
+    "displayName": "Issue Pilot",
+    "shortDescription": "Read-only task preflight and Git drafts",
+    "longDescription": "Check YouTrack task scope, ancestry, prerequisites, design evidence and local Git facts. Draft branch names and commit titles on request. Requires a separately authorized connection for live issue data. 检查开发条件，保留项目规则、操作授权与人工验收。",
+    "developerName": "Zeno",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read"
+    ],
+    "defaultPrompt": [
+      "用 $issue-pilot:issue-pilot 检查 EDU-17 是否可以开始开发，只做预检。"
+    ],
+    "logo": "./assets/icon.svg"
+  }
+}

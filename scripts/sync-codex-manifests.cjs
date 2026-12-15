@@ -6,7 +6,7 @@ if (args.length > 1 || (args.length && args[0] !== '--write')) {
   throw new Error('Usage: node scripts/sync-codex-manifests.cjs [--write]');
 }
 
-for (const name of ['review-toolkit', 'handoff-bridge']) {
+for (const name of ['review-toolkit', 'handoff-bridge', 'issue-pilot']) {
   const root = path.join(__dirname, '..', 'plugins', name);
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'plugin.json'), 'utf8'));
   const { version, description, author, license } = manifest;
