@@ -58,7 +58,7 @@ Supply the material, then start with one sentence; no fixed form is required.
 |---|---|---|
 | handoff-bridge | 0.1.0-rc.7 | 中文入口：写交接、查交接、制定接收方案 / Chinese discovery and prompts for three independent handoff Skills |
 | review-toolkit | 0.1.0-rc.12 | 五项独立能力，客户端按来源验证 / Five independent Skills, verify discovery and behavior in each client |
-| logic-sync | 0.3.0-rc.63 | 三项按需能力：日常主动检查、建库维护、接入引导；目标客户端另验 / Three on-demand Skills: daily checks, knowledge maintenance and setup; verify in your client |
+| logic-sync | 0.3.0-rc.64 | 三项按需能力：日常主动检查、建库维护、接入引导；目标客户端另验 / Three on-demand Skills: daily checks, knowledge maintenance and setup; verify in your client |
 | issue-pilot | 0.1.0-rc.6 | 交互式单任务只读预检与 Git 拟稿，桌面端待试用 / Interactive read-only preflight for one issue and Git drafts, desktop trial pending |
 
 版本是包版本，不是业务契约或部署版本。上表描述仓库内容，不证明远端来源已同步、用户已安装或通过平台审核。新包核心来自已验收候选；包安装来源仍应在目标客户端单独核验。
@@ -97,9 +97,9 @@ See [UPGRADING.md](UPGRADING.md) for separate catalog refresh, installation, sou
 
 ## 包内容与许可 / Contents and license
 
-Author、Review、Adapt 保持 skills-only。Logic Sync 0.3.0-rc.63 包含可选的 Node 同步 Hook／helper（SessionStart、UserPromptSubmit、Stop），不新增 MCP、常驻服务或遥测端点；不自动安装依赖。缺运行时／信任／接入时保留显式 Skill 与项目原生路径。安装不授予业务、项目政策或 Memory 写权限。
+Author、Review、Adapt 保持 skills-only。Logic Sync 0.3.0-rc.64 包含可选的 Node 同步 Hook／helper（SessionStart、UserPromptSubmit、Stop），不新增 MCP、常驻服务或遥测端点；不自动安装依赖。缺运行时／信任／接入时保留显式 Skill 与项目原生路径。安装不授予业务、项目政策或 Memory 写权限。
 
-Author, Review and Adapt remain skills-only. Logic Sync 0.3.0-rc.63 includes optional synchronous Node hooks/helpers (SessionStart, UserPromptSubmit, Stop), not an MCP server, daemon or telemetry endpoint. Dependencies are not installed automatically. Without runtime/trust/setup, retain explicit Skill and project-native workflows. Installation grants no business, policy or Memory write authority.
+Author, Review and Adapt remain skills-only. Logic Sync 0.3.0-rc.64 includes optional synchronous Node hooks/helpers (SessionStart, UserPromptSubmit, Stop), not an MCP server, daemon or telemetry endpoint. Dependencies are not installed automatically. Without runtime/trust/setup, retain explicit Skill and project-native workflows. Installation grants no business, policy or Memory write authority.
 
 分发内容仅包括插件、marketplace、用户说明、LICENSE／NOTICE；备份、验证输出、账号配置和业务材料不入包。
 

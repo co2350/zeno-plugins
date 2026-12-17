@@ -1,3 +1,9 @@
+# Logic Sync 0.3.0-rc.64 · 2026-12-17
+
+在最终检查后登记维护结果。Stop 用中文区分证据变化、不可读与收据异常，检查已完成收据的必需字段。不会自动重试或重放任务。详见[升级与回退](plugins/logic-sync/UPGRADING.md)。
+
+Finalize after the last relevant check. Stop distinguishes changed, unreadable and malformed evidence without replay.
+
 # Issue Pilot 0.1.0-rc.6 · 交互预检候选 / Interactive preflight candidate
 
 第四个独立插件仅提供交互式只读预检和按需拟稿。无人审批的非交互自然语言预检不受支持。桌面端待试用，原插件无需迁移。见[候选验证与回退](plugins/issue-pilot/UPGRADING.md)。
@@ -29,7 +35,7 @@ Handoff Review checks the contract and the read paths authorized for the target 
 | 插件 / Plugin | 版本 / Version |
 |---|---|
 | Handoff Bridge | 0.1.0-rc.4 |
-| Logic Sync | 0.3.0-rc.63 |
+| Logic Sync | 0.3.0-rc.64 |
 | Review Toolkit | 0.1.0-rc.9 |
 
 安装入口见 [README](README.md)。Logic Sync 仍是功能受限的候选版本，验证范围见其[升级说明](plugins/logic-sync/UPGRADING.md)。

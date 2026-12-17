@@ -66,6 +66,14 @@ Genuine first build with no prior entry uses `--initial-build true`, actual sour
 
 Finish assessment after the actual maintenance disposition; a new maintenance write invalidates an earlier completed assessment. Keep original bytes/absence and last-written/read-back hash. Partial failure reports written/unwritten/verified/unknown parts. Restore only unchanged task-owned differences, preserving later edits and foreign locks. Main task owns build/check/readback → independently authorized connection → later independent normal consumption. Valid knowledge survives setup failure; technical success alone is not knowledge readiness. Repetition reads existing results first and repairs only unfinished authorized work.
 
+### Final snapshot and recovery
+
+Settle source edits and test changes before maintenance. Keep PENDING before the authorized knowledge write. Finalize once, after the last related write, readback and required checks on the final scope. Use either finish-maintenance (completed or matching existing) or the checked record UPDATED and assess pair. Preserve actual readiness limits. A passing check does not refresh a receipt. Quiet Stop proves nothing.
+
+Use known changes, including newly relevant files outside the receipt, without another workspace scan. Reuse unchanged evidence. For changed sources or knowledge, reread affected inputs and targets, reconsider meaning, links and coverage, and repeat only affected or mandatory checks. For a replaced check alone, verify producer, input version, scope, targets and result before reuse. Do not rename an artifact to hide a stale scope.
+
+For actual authorized maintenance still in this Task, preserve the previous scope and binding outcome before replacing the receipt. After reinspection, establish fresh PENDING with all applicable reads and sources before any further edits, then verify the real maintained targets and all required checks and finalize once. Do not repeat a binding, invent a write, drop evidence, just rehash, or use NO_DELTA to clear a warning. For partial results inspect stage, completedStages and binding readback first and recover only missing authorized work. If provenance or authority is uncertain, preserve the record and report the limitation. Never replay an ended Task.
+
 ### Guarded composition, when the host supports tool orchestration
 
 After source interpretation, authority and target expectations are known, a standalone PENDING acknowledgement round adds no new decision. Use the host's actual documented return shapes, not assumed `success` flags:

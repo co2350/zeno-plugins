@@ -491,10 +491,49 @@ function receiptValue(ctx) {
   return x;
 }
 const failurePath=ctx=>privatePath(ctx.dataRoot,'dedup/'+hash('failed-write'+'\0'+ctx.key)+'.json',false);
+const evidenceGroups={
+  reads:['已读取的知识','请回读知识内容与链接'],
+  sources:['来源文件','请复核受影响的知识与检查'],
+  targets:['维护目标','请回读维护结果与链接'],
+  checks:['检查文件','请确认最新结果覆盖最终范围']
+};
+class EvidenceError extends Error {
+  constructor(message,detail) {
+    super(message);
+    this.detail=detail; // Only fixed labels and instructions may reach Stop.
+  }
+}
+function validateMaps(value) {
+  const updated=value.schema===2 && value.status==='UPDATED';
+  for(const [group,[label]] of Object.entries(evidenceGroups)){
+    const map=value[group];
+    const required=updated && group!=='checks' && !(group==='reads' && value.initialBuild===true);
+    if(!map || typeof map!=='object' || Array.isArray(map) ||
+       (required && !Object.keys(map).length) ||
+       Object.values(map).some(h=>typeof h!=='string'||!/^[a-f0-9]{64}$/.test(h)))
+      throw new EvidenceError('Invalid prior evidence map','收据中的'+label+'记录无效。请保留现场并核对登记范围。');
+  }
+}
 function verifyFingerprints(root,value) {
-  for(const group of ['reads','sources','targets','checks'])
-    for(const [p,h] of Object.entries(value?.[group]||{}))
-      if(hash(fs.readFileSync(file(root,p)))!==h) throw new Error('Stale evidence');
+  // Assessment-only and older receipts can legitimately omit groups.
+  if(value?.schema===2 && value.status==='UPDATED') validateMaps(value);
+  compareFingerprints(root,value);
+}
+function compareFingerprints(root,value) {
+  // One observation per registered path per pass, including read/target overlap.
+  const observed=new Map();
+  for(const [group,[label,action]] of Object.entries(evidenceGroups)){
+    for(const [p,h] of Object.entries(value?.[group]||{})){
+      if(!observed.has(p)){
+        try {observed.set(p,hash(fs.readFileSync(file(root,p))));}
+        catch {throw new EvidenceError('Evidence unavailable',label+'无法读取。请核对文件是否可用且位于工作区内。');}
+      }
+      if(observed.get(p)!==h) throw new EvidenceError('Stale evidence',label+'发生变化。'+action+'，再核对最终登记。');
+    }
+  }
+}
+function stopWarning(detail) {
+  return {systemMessage:'【Logic Sync · 收尾核验】'+detail+'未完成全部核验，未自动重试。'};
 }
 function saveReceipt(ctx,value) {
   const failed=failurePath(ctx),before=fs.existsSync(failed)?fs.readFileSync(failed):null;
@@ -539,7 +578,7 @@ function reportIntent(ctx,value,assessment,input) {
     return {version:1,state:'unknown'};
   }
   if(typeof input.answerSha256!=='string' || !/^[a-f0-9]{64}$/.test(input.answerSha256))throw new Error('Exact answer SHA256 required');
-  verifyFingerprints(ctx.root,value);
+  // Both assess and Stop already checked fingerprints. Rebuild the specific issue below.
   const output={version:1,state:input.state,answerSha256:input.answerSha256};
   if(input.state==='no_issue'){
     if(!assessment.complete || assessment.disposition!=='NO_DELTA' || input.issue!==undefined)throw new Error('No-issue intent requires complete NO_DELTA');
@@ -582,14 +621,15 @@ function assess(context,options) {
   for(const state of [knowledge,technical]) if(state!==undefined && !readinessStates.includes(state)) throw new Error('Invalid readiness');
   if(disposition!==undefined && !dispositions.includes(disposition)) throw new Error('Invalid disposition');
   if(disposition==='UPDATED' && old?.status!=='UPDATED') throw new Error('Actual maintenance evidence is required for UPDATED');
-  if(disposition==='UPDATED') verifyFingerprints(ctx.root,old);
+  if(disposition==='UPDATED' || (options.stopEvidence && options.stopEvidence.state!=='unknown')) verifyFingerprints(ctx.root,old);
   if(options.notice && applicability!=='project') throw new Error('A scoped project notice cannot be inferred from nonproject or skip');
   const complete=applicability!=='project' || Boolean(knowledge && technical && disposition && disposition!=='PENDING');
   const assessment={applicability,suppressed,complete,...(origin?{origin}:{}),...(knowledge?{knowledge}:{}),...(technical?{technical}:{}),...(disposition?{disposition}:{})};
   const stopEvidence=options.stopEvidence===undefined?undefined:reportIntent(ctx,old,assessment,options.stopEvidence);
   // Validate the optional intent before any independently authorized notice write.
   const notice=options.notice?noticeDisposition(ctx,{knowledge,technical,disposition},options.notice):undefined;
-  const value={...(old||{}),schema:2,workspace:ctx.root,session:ctx.session,turn:ctx.turn,notice,assessment,stopEvidence};
+  // Assessing a legacy maintenance record does not migrate its evidence maps.
+  const value={...(old||{}),schema:old?.status==='UPDATED'?old.schema:2,workspace:ctx.root,session:ctx.session,turn:ctx.turn,notice,assessment,stopEvidence};
   saveReceipt(ctx,value);
   return {assessment,...(notice?{notice}:{}),evidence:'Technical assessment only; not proof of reading, permission, semantics or visible delivery.'};
 }
@@ -657,10 +697,7 @@ function finishMaintenance(context,options,expectedWorkspace) {
     if(ctx.schema===2 && (typeof ctx.helper!=='string'||canonical(ctx.helper)!==canonical(__filename)))throw new Error('Task belongs to another helper runtime resource');
     const prior=receiptValue(ctx);
     if(!prior || !['PENDING','UPDATED'].includes(prior.status))throw new Error('Current actual PENDING maintenance evidence required');
-    for(const group of ['reads','sources','targets','checks']){
-      const values=prior[group];
-      if(!values || typeof values!=='object'||Array.isArray(values)||Object.values(values).some(h=>typeof h!=='string'||!/^[a-f0-9]{64}$/.test(h)))throw new Error('Invalid prior evidence map');
-    }
+    validateMaps(prior);
     const normalized=paths=>[...new Set(paths.map(p=>path.relative(ctx.root,file(ctx.root,p))))].sort();
     const targetNames=normalized(targets),checkNames=normalized(checks),entryName=requested?path.relative(ctx.root,file(ctx.root,entry)):null;
     if(entryName && ![...Object.keys(prior.reads),...Object.keys(prior.sources),...targetNames].includes(entryName))throw new Error('Binding entry lacks current maintenance provenance');
@@ -670,7 +707,7 @@ function finishMaintenance(context,options,expectedWorkspace) {
       if(!prior.assessment?.complete)throw new Error('Earlier partial maintenance requires explicit narrow recovery, not replay');
       const same=(a,b)=>JSON.stringify(a.slice().sort())===JSON.stringify(b.slice().sort());
       if(!same(Object.keys(prior.targets),targetNames)||!same(Object.keys(prior.checks),checkNames)||Object.entries(expectedAssessment).some(([k,v])=>prior.assessment[k]!==v)||(requiredCheck&&!checkNames.length))throw new Error('Existing completion differs from this request');
-      verifyFingerprints(ctx.root,prior);
+      compareFingerprints(ctx.root,prior);
       if(requested){
         result.binding.diagnosis=diagnose(ctx.root,ctx.dataRoot);
         if(result.binding.diagnosis.binding!=='bound'||result.binding.diagnosis.entry!==entryName)throw new Error('Existing binding does not match requested entry');
@@ -722,35 +759,49 @@ function neutralInput(prompt) {
 function hook(input,data) {
   const event=input.hook_event_name;
   if(!['SessionStart','UserPromptSubmit','Stop'].includes(event)) return {};
-  let locator;
-  try {locator=resolve(input.cwd,data,false,{ancestors:false});} catch {return {systemMessage:'Logic Sync locator unavailable; use the project entry and required checks. No task completion inferred.'};}
-  const root=locator?.root||canonical(input.cwd),identity=binding(root,input);
-  if(!data || within(root,path.resolve(data))) return {systemMessage:'Logic Sync private data unavailable or inside project; automatic assessment bridge limited. No project metadata writes.'};
-  if(event==='Stop') {
-    if(input.stop_hook_active || !input.session_id || !input.turn_id) return {};
+  const stopping=event==='Stop';
+  if(stopping && (input.stop_hook_active || !input.session_id || !input.turn_id)) return {};
+  let locator,root;
+  try {
+    locator=resolve(input.cwd,data,false,{ancestors:false});
+    root=locator?.root||canonical(input.cwd);
+  } catch {
+    if(stopping)return stopWarning('项目定位信息不可用。请核对工作区与项目入口。');
+    return {systemMessage:'Logic Sync locator unavailable; use the project entry and required checks. No task completion inferred.'};
+  }
+  const identity=binding(root,input);
+  if(!data || within(root,path.resolve(data))){
+    if(stopping)return stopWarning('私有存储不可用或位于项目内。请核对存储位置。');
+    return {systemMessage:'Logic Sync private data unavailable or inside project; automatic assessment bridge limited. No project metadata writes.'};
+  }
+  if(stopping) {
     let ctx,value;
+    let problem='任务上下文无法确认。请核对当前工作区与会话。';
     try {
       const current=inlineTask(locator||{root,entry:null},input,data);
       if(!current)return {};
-      ctx=contextValue(current);value=receiptValue(ctx);
+      ctx=contextValue(current);
+      problem='任务收据无效或不可读。请保留现场并核对当前任务。';
+      value=receiptValue(ctx);
       // Current user skip/nonproject wins before stale maintenance or failure checks;
       // the old receipt remains intact and is never labeled completed by that choice.
       if(['skip','nonproject'].includes(value?.assessment?.applicability)) return {};
-      if(fs.existsSync(failurePath(ctx))) return {systemMessage:'Logic Sync private receipt persistence failed; automatic closeout is limited. Preserve user constraints; no automatic replay.'};
+      if(fs.existsSync(failurePath(ctx))) return stopWarning('任务收据保存失败。请先核对存储状态，保留原任务限制。');
       // Absence alone is not outstanding work; a current failed-write marker is evidence.
       if(!value)return {};
+      problem='无法确定证据核验失败的原因。请保留现场并核对登记。';
       verifyFingerprints(root,value);
-    } catch {return {systemMessage:'Logic Sync task evidence changed or is invalid; verify project knowledge/checks before claiming closeout. No automatic replay.'};}
+    } catch(error) {return stopWarning(error instanceof EvidenceError?error.detail:problem);}
     if(value.assessment?.suppressed)return {};
     let report;
     try {report=stopReportState(ctx,value,input.last_assistant_message);}
-    catch {return {systemMessage:'Logic Sync current report evidence is invalid or changed; automatic supplementation is not established. Preserve the real issue and user constraints; no replay.'};}
+    catch {return stopWarning('报告证据无效或已变化。请核对实际问题与用户要求，未自动补充。');}
     if(report!=='unreported'){
       // Old/missing intent and PENDING are unknown, not proof of an omission.
       // A verified failure still stays visible without creating a continuation.
       if(report==='unknown'){
-        try {if(Object.entries(value.checks||{}).some(([p,h])=>failedCheck(root,p,h)))return {systemMessage:'Logic Sync has a current failed check, but sufficient report evidence is unavailable. Do not claim completion or automatically replay work.'};}
-        catch {return {systemMessage:'Logic Sync current check evidence is invalid; verify the actual limitation without automatic replay.'};}
+        try {if(Object.entries(value.checks||{}).some(([p,h])=>failedCheck(root,p,h)))return stopWarning('当前检查未通过，缺少充分的报告证据。请核对失败项，暂勿声明完成。');}
+        catch {return stopWarning('检查证据无效。请核对实际检查结果及范围。');}
       }
       return {};
     }

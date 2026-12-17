@@ -1,6 +1,6 @@
 {
   "name": "logic-sync",
-  "version": "0.3.0-rc.63",
+  "version": "0.3.0-rc.64",
   "description": "Project knowledge lookup, evidenced maintenance and guided setup with bounded lifecycle assessment. 项目知识：查阅、更新与接入。查现状用 $logic-sync，更新条目用 $knowledge-maintain，查接入用 $knowledge-setup。",
   "author": {
     "name": "Zeno"

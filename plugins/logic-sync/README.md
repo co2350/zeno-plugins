@@ -3,7 +3,7 @@
 Consult the right project facts, notice readiness/change gaps during normal work, and build or maintain knowledge within authority.
 在正常项目任务中查阅规则与例外、检查知识及接入状态，发现可复用变化后提出建议，并在授权范围内建立和维护知识。
 
-**0.3.0-rc.63 / LIMITED.** 恢复原英文显示名和原默认提示词，仅在介绍中补充中文用途与可复制的 $ 示例；调用名、执行正文、权限和 Hook 不变。 首次调用使用本轮宿主下发的 Task 原值，解析失败时从同一条消息重取。成功后直接复用对应操作的参数数组。 [插件清单](.codex-plugin/plugin.json) · [升级说明](UPGRADING.md)
+**0.3.0-rc.64 / LIMITED.** 在最终检查后登记维护结果。Stop 用中文区分证据变化、不可读与收据异常，检查已完成收据的必需字段。不会自动重试或重放任务。 首次调用使用本轮宿主下发的 Task 原值，解析失败时从同一条消息重取。成功后直接复用对应操作的参数数组。 [插件清单](.codex-plugin/plugin.json) · [升级说明](UPGRADING.md)
 
 ## Minimal example / 最简示例
 
