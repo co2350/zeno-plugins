@@ -1,6 +1,6 @@
 ---
 name: scorecard
-description: "常用写法：$scorecard 给【方案】按百分制评分，说明主要得失；证据不足的项单列。 Use when the user explicitly invokes $scorecard or requests a numeric evaluation with scoring, 打分, 评分, 给分, 几分, or 满分100分. Excludes quoted or translated score requests and qualitative review without numeric intent."
+description: "仅在明确请求数值评分（打分、给分、几分、满分100分）或调用 $scorecard 时使用。Evidence-based numeric scoring. Exclude a quoted score request, translation and qualitative review without numeric intent."
 ---
 
 # Scorecard
@@ -17,7 +17,7 @@ Apply [shared principles](../../references/review-principles.md) when evidence, 
 
 ## Fix the rubric before scoring
 
-Choose at least five important object-specific dimensions and weights summing to 100. A user-requested shorter rubric may use fewer dimensions with reduced coverage disclosed. Preserve the selected dimensions and weights across the evaluation; do not adjust them to obtain a desired score. Include success criteria and relevant safety, correctness, verification and maintenance risks, not a generic technology checklist.
+Use the applicable required rubric. Otherwise choose independent dimensions appropriate to the object (normally five or more). For a narrow object or a requested short rubric, use fewer and disclose coverage. Fix the weights totaling 100 before judging. Do not split one criterion to inflate the count or change weights later. Cover the success criteria and applicable safety, correctness, verification and maintenance risks.
 
 Deeper internal review follows actual decision cost, reversibility, dependencies and evidence uncertainty. Labels, task counts, keywords or a score below a threshold do not independently require another review. Keep depth separate from output length.
 
@@ -35,7 +35,7 @@ Distinguish an observed failed criterion from an unknown one. The former can jus
 
 Keep scoring dimensions, review-coverage dimensions and finding root causes distinct. Where a local contract prescribes coverage dimensions, map each required dimension to exactly one coverage status before totaling; do not create extra coverage dimensions from findings, recommendations, evidence gaps or the scoring table. Derive the compact counts from that mapping, and check the total against the prescribed set.
 
-When applicable project or user rules define a report contract, assemble its required fields from the findings already established. Use its classification and counting definitions: group shared root causes, distinguish severity from disposition, and keep unknown evidence separate from confirmed defects. Before delivering, check that every required field contains the corresponding result, not just a heading. Reuse this one report rather than adding a second review. Without such a contract, use the compact output below; do not invent project fields or trigger extra discovery merely to fill a template.
+Meet the applicable report contract once using the same evidence. Fill required results, apply local counting rules, group shared causes, and distinguish severity, disposition and unknown evidence. No extra investigation solely to fill a template.
 
 Use a compact target/evidence statement, total or deferred-total decision, dimension table (`dimension | score/weight or unknown | basis`), material blockers and next action. Verify weight totals and arithmetic. Separate critical correctness/safety/acceptance blockers from the average: a high score cannot override them. Recommend proceeding, testing, bounded correction or replanning from evidence, not a score target. Do not manufacture repeated optimization when facts are unchanged.
 

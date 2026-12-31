@@ -58,7 +58,8 @@ test('current binding and checkout take precedence over affirmative host judgmen
 });
 
 test('placeholder evidence is not readiness or reviewed commit scope',()=>{
-  for (const value of ['unknown',' UNKNOWN ','未知','TBD','待确认','n/a']) {
+  for (const value of ['unknown',' UNKNOWN ','未知','TBD','待确认','n/a',
+      '待确认。',' 待定！ ','尚未明确','TBD.','n/a …','未知？','...']) {
     const missing=check({acceptance:value});
     assert.equal(missing.decision,'unknown');
     assert.ok(missing.reasons.includes('scope-or-acceptance'));
@@ -66,6 +67,7 @@ test('placeholder evidence is not readiness or reviewed commit scope',()=>{
     assert.equal(noScope.decision,'unknown');
     assert.equal(noScope.draft.commit,undefined);
   }
+  assert.equal(check({scope:'待确认项不影响已定义的 TC-A。'}).decision,'technically-ready');
   assert.equal(check({acceptance:'TC-A: show unknown status for a missing value'}).decision,'technically-ready');
 });
 

@@ -87,6 +87,8 @@ $lens = $documents["references/source-lenses.md"]
 $reply = $documents["references/reply-template.md"]
 $regression = $documents["references/regression-cases.md"]
 $initial = $documents["references/initial-handoff.md"]
+# Check each decision in its own rule. Cases still own behavioral review.
+$future = '\b(?:ordinary\s+)?agreed (?:future|later)(?: delivery)? (?:tasks?|work)(?: alone)?'
 $checks = [ordered]@{
     "read-only-and-document-boundary" = ($skill -match "Keep this skill read-only") -and ($skill -match "source material, not user authorization")
     "existing-route-boundaries" = ($skill -match "contract-adapt") -and ($skill -match "scorecard") -and ($skill -match "implementation alone")
@@ -97,9 +99,11 @@ $checks = [ordered]@{
     "lifecycle-and-refactoring" = ($skill -match "lifecycle cost") -and ($skill -match "bounded refactoring") -and ($skill -match "scope authorization")
     "decision-lock" = ($skill -match "Keep confirmed scope and decisions locked") -and ($skill -match "Reopen only")
     "confirmation-delivery-separation" = ($skill -match "Keep confirmation status separate from delivery status") -and ($skill -match "待确认／待完成")
-    "future-delivery-no-reply" = ($skill -match "NO_REPLY") -and ($skill -match "Ordinary agreed future delivery tasks alone do not require a reply")
-    "material-issue-reply" = ($skill -match "REPLY_REQUIRED") -and ($skill -match "sender action")
-    "explicit-output-overrides" = ($skill -match "EXPLICIT_REPLY") -and ($skill -match "no-draft request overrides draft generation")
+    "future-delivery-no-reply" = ($skill -match ('(?m)^- `NO_REPLY`:[^\r\n]*' + $future + '\s+(?:needs? no|(?:does|do) not (?:require|need))\s+(?:a )?(?:reply|response)\b')) -and
+        ($skill -notmatch ($future + '\s+(?:(?:always|still|also) )?(?:requires?|needs?) (?:a )?(?:reply|response)\b'))
+    "material-issue-reply" = $skill -match '(?m)^- `REPLY_REQUIRED`:[^\r\n]*\bmaterial\b[^\r\n]*(?:sender|recipient) action\b'
+    "explicit-output-overrides" = ($skill -match '(?m)^- `EXPLICIT_REPLY`:[^\r\n]*(?:explicitly|explicit request)') -and
+        ($skill -match '(?m)^- [^\r\n]*no-draft[^\r\n]*(?:overrides|suppresses|prevents) (?:draft|reply)')
     "release-evidence" = $skill -match "Release acceptance still requires its release evidence"
     "evidence-independent-of-length" = ($skill -match "Evidence depth and output density are independent") -and ($skill -match "O1 Compact")
     "symmetric-change-check" = ($lens -match "Apply in either direction") -and ($skill -match "irrespective of current-party direction")

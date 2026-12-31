@@ -1,5 +1,9 @@
 # Review Toolkit migration / 迁移说明
 
+**0.1.0-rc.13**　复核按目的选择主入口，复用同版本同范围证据。按需判断评分、影响与测试保留价值，保留项目要求和关键风险判断。
+
+Route reviews by intent and reuse matching evidence. Score, trace consumers or grade test retention when warranted. Project requirements still apply.
+
 **0.1.0-rc.12 发布候选版。** 用 `test-value-review` 判断新增和存量软件测试的保留价值。默认按核心保护、持续回归、阶段保障、临时验证分级；已有项目分类时沿用该分类。项目决定验证和授权。
 
 **0.1.0-rc.12 release candidate.** Test Value Review classifies new and existing software tests by retention value. It uses project categories when available, otherwise core protection, ongoing regression, transitional checks and diagnostic probes.

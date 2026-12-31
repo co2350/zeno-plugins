@@ -1,3 +1,9 @@
+# 0.1.0-rc.7 · 只读预检 / Read-only preflight
+
+拒绝范围和验收中的整段占位词及句末标点变体。明确区分普通 Git 请求、只读预检与拟稿，保留身份和证据核验。
+
+Reject whole-field placeholders with trailing punctuation in scope and acceptance. Distinguish routine Git requests, read-only checks and drafting.
+
 # 0.1.0-rc.6 · 交互预检候选 / Interactive preflight candidate
 
 任务判断会拒绝用占位值证明范围或验收依据，保留父引用中的身份冲突，并将未命中且含畸形记录的提交列表视为不完整。

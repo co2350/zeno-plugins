@@ -1,22 +1,11 @@
 # Logic Sync
 
-For operator-sensitive claims, first anchor the decisive source expression and its evidenced input domain, then paraphrase. Preserve actual coercion/truthiness, equality, short-circuit result and boundary behavior; do not silently strengthen an observed predicate or invent a type contract. If the domain is unknown, say so. A concise code anchor suffices; no mandatory exhaustive edge-case suite or new execution authority.
+## Evidence for the current decision
 
-Help the original task consult useful project facts and leave durable changes discoverable. Project rules/checks and user authority remain primary; installation grants no writes.
-
-## One claim-directed evidence plan
-
-Use the user's requested claims as the evidence plan, with all required project authority and checks. For a known native intake/entry, use instructions-only consult beside the required native reads; no eager plugin evidence supply or policy-comparison stage is required. Otherwise use bounded evidence consult. Reuse complete current instructions actually supplied by the trusted host. Include known mandatory unread rule paths in the native batch or the explicit evidence request, according to the actual intake route. Paths not yet known need real discovery, never guessed facts or a literal placeholder. Installation and a Task do not grant writes.
-
-Read the relevant native entry and 1–3 relevant topics before substantive decisions, using required project routing/Intake. Collect independent known rule/index inputs and scoped filename or literal-symbol lookups in one supported orchestration; return for a material new question, not just each completed read. Use the returned intakeProtocol and actual knownRoleVersion for followup; matching role transport is not cached business evidence.
-
-Keep needed native registration evidence with the initial index/Intake acquisition rather than discovering a missing registration fact at final closure. Capture source path/line anchors during that first necessary read (named sections or control-flow windows); reuse those verified anchors instead of a citation-only model round after all substantive claims are already settled. If remaining required reads/checks and the resulting technical disposition are genuinely mechanical from already-read facts, batch the current assessment with them under explicit guards. Never preselect an assessment before its necessary evidence; a new contradiction, unresolved semantic question or check failure still returns for judgment. This is acquisition/closure ordering, not permission to omit project policy, registry evidence, necessary test definitions or checks.
-
-For a long reference, locate relevant headings/names, then read the needed section. For source, locate specific symbols and their actual control-flow windows in the relevant scope. A broad set of boilerplate line hits is a locator, not the required flow: refine it rather than replay all hits and then the whole file. Preserve professional exceptions and expand for an unresolved dependency; accessible material needed for a conclusion must still be read.
-
-Stop condition: each requested claim has an actual source/authority anchor, a supported contradiction, or a genuine evidenced limitation after scoped discovery. Missing topic coverage does not require reconstructing the whole module or auditing unrelated implementation branches; retain the exact stable facts the user asked about and necessary dependencies. Keep absence conclusions within the actual entry/search/Intake scope: no hit is not proof of absence. A negative result does not clear older debt. Do not use a limitation label to skip accessible required evidence.
-
-Use the current context and evidence supplied by consult. Its technicalObservation proves only the stated locator/event/helper/private Task observations, not source freshness, full lifecycle or permission. Reuse sufficient observations rather than repeating diagnose. No current Task: keep native scoped intake and report the affected bridge limitation; never fabricate a context or reuse an old one.
+- For project work follow required Intake, read the native entry and start with 1–3 relevant topics. Use the requested claims to select evidence. Collect known rules, index, registration and source locations together when independent. Discover unknown paths before use. Include required policies, specialist exceptions, tests and checks.
+- Search long material by heading or symbol, then read decisive sections and control flow. Capture source anchors as you go. A list of matches is navigation only. For operator-sensitive claims preserve the expression and actual input domain, coercion, equality, truthiness, short-circuit and boundary behavior. Disclose unknown domains.
+- Use complete current evidence once. `technicalObservation` establishes only the named locator, event, helper or Task facts. Do not repeat diagnose unless a relevant fact is missing. For follow-up use the current `intakeProtocol`. Expand for unresolved dependencies, contradictory facts or missing evidence that could affect a claim.
+- Stop when each claim has an authoritative anchor, supported contradiction or evidenced limitation. Check accessible required material first. Confine absence findings to the actual search scope. A miss cannot clear older debt or justify a whole-module audit.
 
 ## Finish the original task
 
@@ -24,7 +13,7 @@ Separately judge knowledge readiness, technical readiness and this task's durabl
 
 Administrative no-change closure is not a new business audit; verify entry/retrieval/setup and required checks, retaining known debt. Business/code conclusions still need scoped live evidence even when no code changed. Keep conclusions within the observed scope; a scenario is not a general type, authorization or execution guarantee.
 
-Use this Task's exact assessmentProtocol to record actual applicability/readiness/disposition before final delivery. Assessment belongs to the selected role, not a separate setup/daily stage. Batch known final metadata commands; never preselect an outcome before seeing evidence. Finish in the normal pass; Stop is omission recovery, not a planned second round. Missing private storage limits the bridge, not native knowledge work; honor an explicit private-write ban.
+Use this Task's exact assessmentProtocol to record actual applicability/readiness/disposition before final delivery. Assessment belongs to the selected role, not a separate setup/daily stage. Batch mechanical final checks and assessment only under guards for observed outcomes. Return to judgment on any unexpected result. Never preselect an assessment. Finish in the normal pass; Stop is omission recovery, not a planned second round. Missing private storage limits the bridge, not native knowledge work; honor an explicit private-write ban.
 
 No issue: quiet. Material gap: once in the original reply, combine fact/gap, impact, next action and genuinely missing authority/person operation. Deliver DEFER/CONFLICT unless suppressed. Skip prevents closeout and continuation; suppression does not clear work, grant writes or settle old debt.
 

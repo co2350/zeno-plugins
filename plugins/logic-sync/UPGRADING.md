@@ -1,4 +1,6 @@
-# Logic Sync 0.3.0-rc.64 LIMITED / 升级与退出说明
+# Logic Sync 0.3.0-rc.65 LIMITED / 升级与退出说明
+
+rc.65　精简咨询协议说明。任务内可复用同版本的完整角色说明，按需重读实际证据。纯致谢不启动项目流程，带后续请求时照常判断。沿用现有 Stop 与收据保护。 Shorter consultation guidance, same-task instruction reuse and narrow thanks handling. Evidence stays current. Existing Stop and receipt safeguards remain.
 
 rc.64　在最终检查后登记维护结果。Stop 用中文区分证据变化、不可读与收据异常，检查已完成收据的必需字段。不会自动重试或重放任务。合规空检查组、首次建库和旧版收据继续兼容。无需迁移，回退请通过原分发渠道重装此前验证过的版本。
 

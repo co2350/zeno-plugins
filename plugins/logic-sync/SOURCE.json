@@ -1,23 +1,23 @@
 {
   "package": "logic-sync",
-  "version": "0.3.0-rc.64",
+  "version": "0.3.0-rc.65",
   "license": "Apache-2.0",
   "acceptedBaseline": "rc.59 scoped local lifecycle acceptance",
   "runtimeByteExact": {
     "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
-    "NOTICE": "f99a12c02faf1618aecbab743a66025eef785cdb9402eca6c06a235b9c72e378",
-    ".codex-plugin/plugin.json": "e443e33b75554453f17379a5af832b8d9889dac035ad6206a414f5e751ddbe6d",
+    "NOTICE": "660bf63457df3fb5d8f4713cdc14b5f3a62c4f931f7a88c78c0036b85897c9dd",
+    ".codex-plugin/plugin.json": "d4558601c04b524efe26297f4ac0cadd9c94752e415d9398941ec2fc33c2ec42",
     "assets/icon.svg": "280396ca75c0a641652c2c0211aa0693fc271b53e47d0f3586dfb9b46324209d",
     "hooks/hooks.json": "998b7c65bee7eba63c5e9b258f32f5bfa1bf83891794979726a734b329a379f0",
     "references/knowledge-lifecycle.md": "f74d9010e739219d9bae56fba0752babd071a4c2f67356eb3ea0409405b53111",
     "scripts/evidence_intake.cjs": "ff0c0aaf778fd6086cbaf900754d75e8a19bde628e9cbd97748e96cdd28e091f",
-    "scripts/logic_sync.cjs": "8adc4743d7f1c5fe4bac64739c07ecde8ecbf5d60780093786f78d8fca4fed3c",
-    "skills/knowledge-maintain/SKILL.md": "62aa55d656b0f699bce707597239442d8c60acb31c40d6d10cf96b1ba025e29f",
-    "skills/knowledge-setup/SKILL.md": "4424064c8a5f579ec8133b82fae850699353eff55484a253717edd5d344a830c",
-    "skills/logic-sync/SKILL.md": "d3e1e0461f70cbce55ec1f8461cef0ec583f1fc2e9e6f83d275a68b112176bef",
+    "scripts/logic_sync.cjs": "50100a9805235fed389cc2ba20ab327b4c3675246ccc5c3561153347a0424a14",
+    "skills/knowledge-maintain/SKILL.md": "0fc00c5979e10ce587c4acc68f0046c5c138ab8131724b18181ae8d0b9c131cd",
+    "skills/knowledge-setup/SKILL.md": "048ec0ecf76f3e09bcf456b97e265366d2122d504325b831b4efe78261a85274",
+    "skills/logic-sync/SKILL.md": "d4e5df407b4449d90944b96537ecdca3e0f56bcd8806272abc54d3df76db51ee",
     "skills/logic-sync/agents/openai.yaml": "e1fbadd255ef53be4f85a22ca7e8dd4bb352fd8d5d443d7661dd766f31e4b10c",
     "skills/logic-sync/references/runtime.md": "a27aba2ba9d43ed26f0a7da2f5c14791c22d064c7efe54ea9e09c350716a0a03",
-    "skills/logic-sync/references/workflow.md": "bd1a880c95b68b33006f639f4342aa977182e1b534ab169def468a48b74c7b30",
+    "skills/logic-sync/references/workflow.md": "827c41c80e07fda1cfd0495de18f2025474465a675a8287bd9db879202d3a239",
     "skills/knowledge-setup/agents/openai.yaml": "6f229a8920d3f206f341efe4233a6f31a0b76da1a26b8f45b194860778e0f732",
     "skills/knowledge-setup/references/workflow.md": "2bbf44b685fac9c90d32e64a511e07df346c15007bfb8a1104e1523bbb6a92d6",
     "skills/knowledge-maintain/agents/openai.yaml": "810c28785dab4228ede26ae98cc7eaeada7fbae8442f22c3c41101229eeb9ff8",
@@ -35,13 +35,13 @@
   "runtimeByteExactMeaning": "SHA-256 fingerprints of this public package. The prior baseline describes earlier scoped validation. The public manifest omits direct author contact.",
   "maintenanceCandidate": {
     "status": "LIMITED",
-    "helperSha256": "8adc4743d7f1c5fe4bac64739c07ecde8ecbf5d60780093786f78d8fca4fed3c",
-    "previousHelperSha256": "f5711506fcd40d7026c39240e58418351ff4dd2e886dceba9ac3a17b608fa97f",
+    "helperSha256": "50100a9805235fed389cc2ba20ab327b4c3675246ccc5c3561153347a0424a14",
+    "previousHelperSha256": "8adc4743d7f1c5fe4bac64739c07ecde8ecbf5d60780093786f78d8fca4fed3c",
     "knownGaps": [
       "Natural necessary Stop supplement, single reentry and subsequent authorized-maintenance chain not demonstrated.",
       "Generation and token usage evidence unavailable for seven additional rejected identities."
     ],
-    "releaseStatus": "rc.64 LIMITED: final snapshot guidance, scoped receipt validation and classified Chinese Stop messages. Prior acceptance limits remain.",
-    "proposedVersion": "0.3.0-rc.64"
+    "releaseStatus": "rc.65 LIMITED: concise consultation guidance, same-task instruction reuse and narrow thanks handling. Prior acceptance limits remain.",
+    "proposedVersion": "0.3.0-rc.65"
   }
 }

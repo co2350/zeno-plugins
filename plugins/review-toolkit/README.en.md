@@ -1,6 +1,6 @@
 # Review Toolkit
 
-**0.1.0-rc.12 release candidate.** Test Value Review classifies new and existing software tests by retention value. It uses project categories when available, otherwise core protection, ongoing regression, transitional checks and diagnostic probes.
+**0.1.0-rc.13 release candidate.** Route reviews by intent and reuse matching evidence. Score, trace consumers or grade test retention when warranted. Project requirements still apply.
 
 **0.1.0-rc.9:** Selecting files does not select delta-only review. Explain material design and maintenance tradeoffs in the first response, within the existing report.
 

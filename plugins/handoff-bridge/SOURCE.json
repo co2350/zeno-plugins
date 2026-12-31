@@ -1,39 +1,39 @@
 {
-  "scope": "Package-only compatibility update for older Codex readers of desktop installs. Existing Skill resource hashes retain their source versions.",
+  "scope": "Separate authoring, review and recipient adaptation. Keep reply triage concise, preserve first delivery and distinguish agreement from delivery.",
   "skills": {
     "handoff-author": {
-      "version": "0.1.0-rc.2",
+      "version": "0.1.0-rc.3",
       "files": {
         "agents/openai.yaml": "8b5a6700358be5cb3fc13178a68cfbecb1503999d964678180472ff0eb987fb0",
         "references/web-handoffs.md": "ab83e29bd2d730b17e87fa6d104a8b1875795772f0ae63ce5311baed6d50d655",
-        "SKILL.md": "aa16f3825f17c686d8c1ebbd075a9fec89f3643426560e58c667b3d727a7ebb1"
+        "SKILL.md": "2ce4aaa8181bb2d79365a7183d1b9550ea6cc2d9874dd8533a0defbee3a2eaf6"
       }
     },
     "handoff-review": {
-      "version": "0.1.0-rc.5",
+      "version": "0.1.0-rc.6",
       "files": {
         "agents/openai.yaml": "4970f2078ccbfed94b163dfd8cfffedcea0766cbfebb22a3af554494104fd794",
         "references/initial-handoff.md": "2a59dc0b29f31390a289ac62bda32741b48fe60906eca9a36e6c32a734958395",
         "references/regression-cases.md": "45137eaa40ec382e3efba129b8a7aa7033e40915f0ca8ac187f4ba552f1b4cc8",
         "references/reply-template.md": "63d8ef4a11de151e019215e1a42672497b12f9c661e479ae37df6a1fca602387",
         "references/source-lenses.md": "ba43201f96bb108e990d48e3f77a016f0060e0154637157c3aac4228c6f2788a",
-        "scripts/validate.ps1": "e2a677c5a8d030a6095ce52b3bc15a8f2060759f36ac0d70fca99650a5c616af",
-        "SKILL.md": "5fc0226fceb44eb96c33e880452086b0f8bde28d6d8332fffee53f05b84e38ca"
+        "scripts/validate.ps1": "03ed063076c6f13b65791570ca7dd2038028b60928d8cc7f98b8432ccc8c2ffb",
+        "SKILL.md": "87211693db54fd70fb8b1fc0010c3a1d40ff2a10967c14201ffcd3e8c61e09a9"
       }
     },
     "contract-adapt": {
-      "version": "0.1.0-rc.2",
+      "version": "0.1.0-rc.3",
       "files": {
         "agents/openai.yaml": "38e84b6153eaaed47adc373b8ab3cfc5989129299fe0d04744db3c9401bd84e8",
         "references/backend-adaptation.md": "c871fd8fcd6b9aab05da02ebf495e075ac97498812760ad9d8bbce2b73c8f4d6",
         "references/frontend-adaptation.md": "0b486019fa01a49d91d08c3a396688973ba9272edde72d4f4e5e8af5628c064a",
-        "SKILL.md": "7e8ce217b5cfd0ad4fad5c9d135564ee6265d1c356971fdbe39d339f0a076d0b"
+        "SKILL.md": "70925c99d0b9e46ee268d64ae7735dcc0633c4886bb00fbcf9c9a420da3effde"
       }
     }
   },
-  "version": "0.1.0-rc.7",
+  "version": "0.1.0-rc.8",
   "package_sha256": {
-    "plugin.json": "bdce02da119f837d528de4c8fc5e12c8550a53daf07091b44b13a6052e545b02",
-    ".codex-plugin/plugin.json": "5da2ec666afb97de3c05ce6e5c8804d2f9b68f12341d57070abe74dfbd1614fd"
+    "plugin.json": "0fe448a8f0981e45910a7ee6e951f71f6dd0417abd97ece3c4754d7b936a7928",
+    ".codex-plugin/plugin.json": "1528b998c9e75fb7f4ccffc95b17d20eb416c568daa0e2ef6dc0278bd5fe782c"
   }
 }

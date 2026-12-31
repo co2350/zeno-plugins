@@ -1,6 +1,6 @@
 {
   "name": "review-toolkit",
-  "version": "0.1.0-rc.12",
+  "version": "0.1.0-rc.13",
   "description": "Five independent Skills for review, code quality, scoring, downstream impact and software test retention grading. 复核方案、检查代码质量、评分、分析变更影响和测试价值分级。",
   "author": {
     "name": "Zeno"

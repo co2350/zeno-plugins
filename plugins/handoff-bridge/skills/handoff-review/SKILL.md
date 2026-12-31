@@ -1,6 +1,6 @@
 ---
 name: handoff-review
-description: "Use when the user provides a software-team handoff, Changelog, proposal, reply, or acceptance decision and asks for read-only judgment, initial-handoff readiness, confirmation status, or sendable material, including frontend-to-backend, backend-to-frontend, product, QA, or operations collaboration. 常用写法：$handoff-review 只读复核这份交接：接收方能否开始？请指出缺失信息和待确认项。"
+description: "Use when an existing handoff, proposal, Changelog or reply needs read-only judgment, initial-handoff readiness, agreement or reply triage. Includes frontend-to-backend and backend-to-frontend. 已有交接能否发出、是否同意、要不要回复或如何回应。新写交接用 handoff-author，接收方落地用 contract-adapt。"
 ---
 
 # Handoff Review
@@ -22,7 +22,7 @@ Ordinary explanations, translation or rewriting alone, code-diff review, open-en
 
 ## Review Flow
 
-1. Establish parties, recipient, and requested stage: initial handoff, proposal review, scope confirmation, contract delivery, or acceptance. For first-send readiness or preparation, read [initial handoff](references/initial-handoff.md) and reuse the applicable delivery producer and authoritative material. Preserve useful source numbering; split groups only when verdict, owner, blocker, or next action differs.
+1. Identify the parties, recipient and requested stage. For first-send readiness read [initial handoff](references/initial-handoff.md) and use the existing producer and authoritative version. A new handoff alone belongs to `handoff-author`. If asked to review and revise, return one corrected body. Preserve useful numbering and split only on different verdicts, owners, blockers or next actions.
 2. Check decision-changing premises using supplied material and the relevant project rules. For a material gap, distinguish the semantic owner, available evidence and next actor before deciding who needs a message. Resolve authorized, readable evidence first; unfinished work on the current side is not automatically a request to the other side. Read [source lenses](references/source-lenses.md) when ownership, conflicting evidence, semantic impact, or evidence depth needs analysis. Its **Change Justification Check** applies to backend-owned changes in either direction; other software roles use the corresponding responsibility lens. When the actual read scope falls short of a confirmed outcome and the difference could change who owns the correction, apply the Change Justification Check before assigning the change.
 3. Judge each group: `同意`, `待优化`, `拒绝`, or `待确认`. Preserve valid outcomes when correcting a mechanism. Keep confirmation status separate from delivery status: delegated field finalization, development, tests, deployment, and integration are not open decisions by themselves.
 4. Return the smallest complete judgment. For response review, apply the Reply Need Gate; for an initial handoff, decide material readiness and output using the initial-handoff guide. Read [reply guidance](references/reply-template.md) only when generating a response to another party.
@@ -31,7 +31,7 @@ Ordinary explanations, translation or rewriting alone, code-diff review, open-en
 
 Evidence depth and output density are independent. E1 Contract covers stable contracts and decisions; E2 Code corroborates behavior and consumers; E3 Deep covers material hidden data, security, cross-system, or environment premises. Deeper evidence does not require a longer report.
 
-Default to O1 Compact: verdict and stage readiness, material reasons, confirmation status, delivery status where relevant, and next action. Response reviews include reply need; sender-owned first drafts include readiness and the author's corrections instead. State the current party/stage when useful. Several independent disputes may need O2; O3 is for explicitly detailed or formal records.
+Default to O1 Compact. Answer the requested decision first, with material reasons and next action. Include stage, parties, confirmation, delivery or corrections when relevant. For reply-only triage, give the decision and reason. Use O2 for multiple disputes and O3 for requested detailed records.
 
 Reuse already-verified evidence when its version and scope still apply; read further only for a material change, conflict or gap. Stop when the stage verdict and next action are stable. Disclose missing or indirect evidence; a reported test is not one executed by this reviewer. If necessary evidence is inaccessible or its holder is unclear, identify that limit to the current user instead of inventing an external obligation. Continue judging independent groups; avoid broad scans or defaults invented to fill a template.
 
@@ -41,14 +41,14 @@ Summarize agreement; expand disputed groups. Give one preferred path and explain
 
 Evaluate the requested stage, not every future stage. NO_REPLY suppresses unnecessary response drafts, not the first delivery requested by the user. Initial-material readiness never implies recipient agreement or acceptance.
 
-- `NO_REPLY`: required decisions and material premises for this stage are confirmed; no correction, disagreement, or decision-changing question needs the sender's action. Return the judgment, no acknowledgement draft. Ordinary agreed future delivery tasks alone do not require a reply.
+- `NO_REPLY`: this stage is agreed and needs no sender action. Give the judgment without an acknowledgement draft. Agreed future work alone needs no reply.
 - `REPLY_REQUIRED`: a material correction, disagreement, decision or evidence request needs actual recipient or sender action at this stage, with enough basis to explain the request. Provide one sendable response limited to those matters. An unresolved review premise alone does not meet this gate.
 - `EXPLICIT_REPLY`: the user explicitly asks for a reply, including after agreement. A review-then-reply request still needs necessary authorized checks first. An explicit wording-only or no-investigation request stays within that scope, preserving unknowns rather than adding an investigation.
 - An explicit only-judgment or no-draft request overrides draft generation; still identify reply need.
 
 When an unresolved current-stage premise needs a current-side check or work, state that next action briefly without an outbound draft or a false NO_REPLY closure. Agreed work for a later stage still follows NO_REPLY above. A blocked check first calls for a concrete explanation to the current user, not an automatic holding reply. Draft if actual recipient action or an explicit scoped request warrants it. A planned check is not an ongoing one; do not imply work, correction or verification already happened. Real external dependencies and shared choices can be discussed before every detail is known.
 
-Write `待确认：无` when no decision-changing issue remains. Distinguish an open choice from a required correction or missing delivery evidence; never combine them as `待确认／待完成`. Scope can be `已确认、待开发` with contracts pending. Release acceptance still requires its release evidence; earlier scope remains locked.
+Use `待确认：无` only in a full status report with no open decision. Never combine decisions, corrections or missing delivery evidence as `待确认／待完成`. Scope may be `已确认、待开发`. Release acceptance still requires its release evidence. Agreed scope stays locked.
 
 ## Maintenance
 

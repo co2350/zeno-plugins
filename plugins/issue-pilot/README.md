@@ -1,6 +1,6 @@
 # Issue Pilot
 
-[English](README.en.md) · 0.1.0-rc.6 · 单任务只读预检候选
+[English](README.en.md) · 0.1.0-rc.7 · 单任务只读预检候选
 
 在已配置的工作目录问“检查 EDU-17 是否可以开始开发”。显式调用优先从客户端的 `$` 列表选 Issue Pilot。通过插件加载时使用完整名称 `$issue-pilot:issue-pilot`，纯文本短名 `$issue-pilot` 可能只显示目录信息。要拟稿时另问“根据已审阅的暂存差异，为 EDU-17 拟分支名和提交标题，不执行”。普通探索不需要编号。
 

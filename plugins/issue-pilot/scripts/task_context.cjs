@@ -3,11 +3,10 @@
 const ID = /^[A-Z][A-Z0-9_]*-[1-9]\d*$/;
 const FULL_SHA = /^(?:[a-f0-9]{40}|[a-f0-9]{64})$/;
 
-// The caller still verifies meaning. Reject only whole-field placeholders.
+// Only reject a whole placeholder (including sentence punctuation). The host verifies meaning.
 function hasEvidence(value) {
   if (typeof value !== 'string') return false;
-  const text = value.trim();
-  return text.length > 0 && !/^(?:unknown|tbd|n\/a|未知|待确认)$/i.test(text);
+  return !/^(?:unknown|tbd|n\/a|未知|待确认|待定|尚未明确)?[\s.,;:!?…。，；：！？、]*$/iu.test(value.trim());
 }
 
 // Underscores inside a key are legal. After the number they delimit a slug.

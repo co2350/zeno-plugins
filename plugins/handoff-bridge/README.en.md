@@ -1,6 +1,6 @@
 # Handoff Bridge
 
-**0.1.0-rc.7 release candidate.** Older Codex CLI readers can discover the three Skills after Desktop installs the package.
+**0.1.0-rc.8 release candidate.** Separate authoring, review and recipient adaptation. Keep reply triage concise, preserve first delivery and distinguish agreement from delivery.
 
 Prepare, review or adapt software-team handoffs through three independent Skills in one install, without a mandatory pipeline.
 
@@ -46,6 +46,6 @@ Choose handoff-review. Preserve the stated role and the recipient's actual next 
 
 Select Handoff Bridge from the zeno-plugins team source. Existing users disable the three old standalone plugins and verify one effective source per Skill in a fresh context; retain recovery information and never patch caches. Git distribution is not official-directory review.
 The root repository UPGRADING.md announces the first-distribution compatibility deadline. Old paths/catalog entries remain temporarily frozen; expiry never automatically uninstalls a colleague's plugin.
-Bundle 0.1.0-rc.6. Handoff Review grounds proposed mechanisms in uncovered scenarios and their deployment, operations, and verification costs. It checks effective grantees, allowed actions, and server-side data scope when evaluating permission reuse. See [SOURCE.json](SOURCE.json) for provenance and current hashes.
+Handoff Review grounds proposed mechanisms in uncovered scenarios and their deployment, operations, and verification costs. It checks effective grantees, allowed actions, and server-side data scope when evaluating permission reuse. See [SOURCE.json](SOURCE.json) for provenance and current hashes.
 
 License: [Apache-2.0](LICENSE). Attribution: [NOTICE](NOTICE).

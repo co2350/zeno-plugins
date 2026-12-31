@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "issue-pilot",
-  "version": "0.1.0-rc.6",
+  "version": "0.1.0-rc.7",
   "description": "Read-only YouTrack task readiness, Git context and draft names for a single issue. 核对任务、需求、依赖、设计与 Git 现状，按需拟写分支名和提交标题。",
   "author": {
     "name": "Zeno"

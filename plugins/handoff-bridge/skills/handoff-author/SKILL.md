@@ -1,6 +1,6 @@
 ---
 name: handoff-author
-description: "常用写法：$handoff-author 把【这次变更】整理成给【接收方】的交接说明，让对方知道做什么、怎么验收。 Use when asked to produce or maintain software-team handoff material, a requirements brief, Changelog, delivery note, or revision for a recipient's next action. Supports backend-to-frontend, frontend-to-backend, product, QA, and operations; not ordinary rewriting or readiness-only review."
+description: "为下一方新写、更新或整理可交付的交接材料、需求、Changelog 或变更说明。Use to author or revise software-team handoffs for a concrete recipient. Existing draft readiness or reply decisions belong to handoff-review. Excludes ordinary rewriting and recipient implementation."
 ---
 
 # Handoff Author
@@ -10,7 +10,7 @@ Produce useful, evidence-backed material for the next party, not a record of eve
 ## Start from the intended next action
 
 - Identify the sender, recipient, purpose and authoritative material/version from the request; do not infer roles from the repository. Infer obvious details instead of running a role questionnaire.
-- Reuse the project's applicable producer, format and original file. This Skill supplies portable authoring guidance, not a second project Changelog standard. Existing suitable material may need only a summary or delta.
+- Reuse the applicable producer, format and authoritative file. A delta or summary may suffice. For a combined review and revision, apply verified corrections once to that material. Do not start a second review or create a competing Changelog.
 - Distinguish goals, verified facts, confirmed constraints/decisions and candidate mechanisms. A page accepted against Mock does not establish a backend contract or end-to-end success. Changelog describes actual changes, not planned work disguised as delivered.
 - Attribute each confirmation to its party, scope and applicable record. The sender's page expectations are requirements for discussion unless jointly confirmed; do not promote them into agreed server rules under an unqualified "confirmed" heading.
 - Separate confirmation from delivery and verification. Agreed scope can remain confirmed while development, DTOs, tests, deployment or integration are pending. Attribute reported tests; never describe them as tests you executed.

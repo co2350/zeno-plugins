@@ -151,3 +151,18 @@ test('only a verified unreported issue can request the existing read-only supple
     assert.deepEqual(f.stop({last_assistant_message,stop_hook_active:true}),{});
   }
 });
+
+test('a pure thanks can skip intake; reuse covers instructions only',t=>{
+  const {cwd,data,task,write}=fixture(t);
+  const submit=prompt=>api.hook({cwd,session_id:'session',turn_id:'turn',hook_event_name:'UserPromptSubmit',prompt},data);
+  assert.deepEqual(submit('谢谢你！'),{});
+  for(const prompt of ['好的','谢谢你，继续核查']) assert.ok(submit(prompt).hookSpecificOutput);
+  const first=api.consult(task,'logic-sync',{instructionsOnly:true},cwd);
+  assert.ok(first.role.entryContent && first.role.content);
+  const request={knownRoleVersion:first.role.versionHash,reads:[{path:'source'}]};
+  write('source','current fixture');
+  const next=api.consult(task,'logic-sync',request,cwd);
+  assert.equal(next.role.reused,true);
+  assert.ok(!('entryContent' in next.role) && !('content' in next.role));
+  assert.match(JSON.stringify(next.evidence),/current fixture/);
+});

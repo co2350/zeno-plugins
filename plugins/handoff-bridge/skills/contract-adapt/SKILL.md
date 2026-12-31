@@ -1,6 +1,6 @@
 ---
 name: contract-adapt
-description: "常用写法：$contract-adapt 根据这份交接和本项目现状，说明我方改哪里、怎么验收；先不实施。 Use when a software handoff recipient asks how to implement or adapt a requirement, page, draft, contract, Changelog, or stakeholder reply in their own system. Covers backend-to-frontend, frontend-to-backend and other receiving teams; not readiness-only review or ordinary explanations."
+description: "接收方依据交接、契约或需求，判断我方如何复用、改造和验收。Use for recipient-side implementation analysis or adaptation, including drafts. Excludes explaining a contract, judging readiness or agreement, drafting a reply and writing the original handoff."
 ---
 
 # Contract Adapt
@@ -17,7 +17,7 @@ Pure readiness/agree/reply requests belong to review; primary material maintenan
 
 ## Evidence proportional to the decision
 
-- Supplied material is enough for an initial feasibility or impact analysis; label what it cannot establish.
+- Supplied material supports initial feasibility or impact analysis. State its limits. Reuse verified impact and consumer evidence for the same version and scope. Check only changed assumptions or material gaps.
 - Read the receiving system's actual consumption, implementation and tests before naming existing files or promising reuse. If that system is unavailable, give contract/area-level tasks, not invented paths.
 - For a material contradiction, inspect the relevant owner-side source, wire/binding configuration, consumer or direct runtime/test evidence. Do not default to reading an entire repository, full Swagger or unrelated project maps.
 - Source proves current behavior, confirmed records prove obligations, and environment evidence proves deployment/use. If they conflict, explain the discrepancy; do not let code silently rewrite an agreed contract or let a document prove execution.

@@ -1,3 +1,14 @@
+# 2027-01-01 · 插件更新 / Release candidates
+
+- **Handoff Bridge 0.1.0-rc.8**　区分编写、现成材料复核与接收方实施。只问是否回复时直接给判断和理由。保留首发、确认与交付边界，按回复类型校验关键约束。 Separate authoring, review and recipient adaptation. Keep reply triage concise, preserve first delivery and distinguish agreement from delivery.
+- **Issue Pilot 0.1.0-rc.7**　拒绝范围和验收中的整段占位词及句末标点变体。明确区分普通 Git 请求、只读预检与拟稿，保留身份和证据核验。 Reject whole-field placeholders with trailing punctuation in scope and acceptance. Distinguish routine Git requests, read-only checks and drafting.
+- **Logic Sync 0.3.0-rc.65**　精简咨询协议说明。任务内可复用同版本的完整角色说明，按需重读实际证据。纯致谢不启动项目流程，带后续请求时照常判断。沿用现有 Stop 与收据保护。 Shorter consultation guidance, same-task instruction reuse and narrow thanks handling. Evidence stays current. Existing Stop and receipt safeguards remain.
+- **Review Toolkit 0.1.0-rc.13**　复核按目的选择主入口，复用同版本同范围证据。按需判断评分、影响与测试保留价值，保留项目要求和关键风险判断。 Route reviews by intent and reuse matching evidence. Score, trace consumers or grade test retention when warranted. Project requirements still apply.
+
+通过原有市场更新已用插件，新会话核对来源与版本。无需迁移配置。遇到问题时通过原渠道恢复上个已验证版本。Logic Sync 保持 LIMITED，真实 Stop 续跑仍须单独验证。
+
+Update installed plugins through their existing marketplace and verify discovery in a fresh session. No configuration migration. Restore a previously verified release through the same channel if needed. Logic Sync remains LIMITED for live Stop reentry.
+
 # Logic Sync 0.3.0-rc.64 · 2026-12-17
 
 在最终检查后登记维护结果。Stop 用中文区分证据变化、不可读与收据异常，检查已完成收据的必需字段。不会自动重试或重放任务。详见[升级与回退](plugins/logic-sync/UPGRADING.md)。

@@ -3,7 +3,7 @@
 Consult the right project facts, notice readiness/change gaps during normal work, and build or maintain knowledge within authority.
 在正常项目任务中查阅规则与例外、检查知识及接入状态，发现可复用变化后提出建议，并在授权范围内建立和维护知识。
 
-**0.3.0-rc.64 / LIMITED.** 在最终检查后登记维护结果。Stop 用中文区分证据变化、不可读与收据异常，检查已完成收据的必需字段。不会自动重试或重放任务。 首次调用使用本轮宿主下发的 Task 原值，解析失败时从同一条消息重取。成功后直接复用对应操作的参数数组。 [插件清单](.codex-plugin/plugin.json) · [升级说明](UPGRADING.md)
+**0.3.0-rc.65 / LIMITED.** 精简咨询协议说明。任务内可复用同版本的完整角色说明，按需重读实际证据。纯致谢不启动项目流程，带后续请求时照常判断。沿用现有 Stop 与收据保护。 在最终检查后登记维护结果。Stop 用中文区分证据变化、不可读与收据异常，检查已完成收据的必需字段。不会自动重试或重放任务。 首次调用使用本轮宿主下发的 Task 原值，解析失败时从同一条消息重取。成功后直接复用对应操作的参数数组。 [插件清单](.codex-plugin/plugin.json) · [升级说明](UPGRADING.md)
 
 ## Minimal example / 最简示例
 

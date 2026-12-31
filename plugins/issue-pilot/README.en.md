@@ -1,6 +1,6 @@
 # Issue Pilot
 
-[中文](README.md) · 0.1.0-rc.6 · Read-only candidate
+[中文](README.md) · 0.1.0-rc.7 · Read-only candidate
 
 Use an interactive client that loads the skill, permits local identity checks and can handle approvals. Prefer the fully qualified name. Natural language routing depends on the client. Desktop compatibility awaits a controlled trial.
 

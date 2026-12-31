@@ -1,11 +1,11 @@
 ---
 name: change-impact
-description: "哪些下游要处理、哪些报表要跟着改、换版后谁还在使用旧字段或链接？用于这类变更影响判断，也可在实施、计划或复核中独立使用。Use when a change to a shared field, export, source or template may affect consumers or a project requires checking them. A definition or translation alone does not call for impact analysis."
+description: "共享字段、模板、数据源或导出变更后，哪些下游要改？Trace real consumers for requested, required or unresolved impact decisions. Exclude definitions, translation and local edits with established isolation. Receiving-side implementation planning belongs to contract-adapt."
 ---
 
 # Change Impact
 
-Keep the requested task. This read-only check supplies an impact judgment that a plan, implementation or review can use.
+Supply one read-only impact judgment to the current plan, implementation or review. Reuse its consumer list. When isolation is established and no check is required, stop without a second investigation.
 
 1. Identify the changed object, the old and new behavior, and the decision this judgment must support. Use the project's names and sources. If only the meaning of a term is requested, answer it directly.
 2. Follow actual consumers from the changed object. Look for who reads, writes, constructs, copies or refers to it, including fixtures, generated material or known external recipients where relevant. Inspect how each uses the changed part. A matching name is a lead; a current reference or representative sample explains the effect.
